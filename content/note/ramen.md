@@ -47,7 +47,7 @@ title: "ラーメン"
 
 ### 油そば
 
-![東京麺珍亭本舗 麻布店：油そば](/images/ramen/%E6%B2%B9%E3%81%9D%E3%81%AF%E3%82%99_%E6%9D%B1%E4%BA%AC%E9%BA%BA%E7%8F%8D%E4%BA%AD%E6%9C%AC%E8%88%97.jpeg)
+![東京麺珍亭本舗 麻布店：油そば](/images/ramen/menchintei-azabu-aburasoba.jpeg)
 
 ## 博多ラーメン 和（赤坂）
 
@@ -59,7 +59,7 @@ title: "ラーメン"
 
 [Google マップ](https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%81%98%E3%82%83%E3%82%93%E3%81%8C%E3%82%89%20%E8%8A%9D%E5%A4%A7%E9%96%80%E5%BA%97)
 
-![九州じゃんがら 芝大門店のラーメン](/images/ramen/%E4%B9%9D%E5%B7%9E%E3%81%97%E3%82%99%E3%82%83%E3%82%93%E3%81%8B%E3%82%99%E3%82%89%E8%8A%9D%E5%A4%A7%E9%96%80.jpeg)
+![九州じゃんがら 芝大門店のラーメン](/images/ramen/kyushu-jangara-shibadaimon.jpeg)
 
 ## 赤坂麺処 友
 
