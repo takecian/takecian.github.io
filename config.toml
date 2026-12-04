@@ -28,6 +28,7 @@ disqusShortname = ""  # Adding empty Disqus shortname to prevent errors
 
 [params]
 	subtitle = "Diary"
+	customCSS = "css/custom.css"
 
 	# Optional 64x64 avatar image.
 	avatar = "https://takecian.github.io/images/avatar.jpg"
