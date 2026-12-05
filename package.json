@@ -1,0 +1,23 @@
+{
+  "name": "takecian-astro-preview",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.15.0"
+  },
+  "scripts": {
+    "predev": "node Scripts/astro-static.mjs",
+    "dev": "astro dev --host localhost",
+    "build": "node Scripts/astro-static.mjs && astro build && node Scripts/astro-feeds.mjs",
+    "preview": "astro preview --host localhost",
+    "test": "node --test tests/astro-preview.test.mjs",
+    "build:release": "ASTRO_PAGES_RELEASE=1 npm run build"
+  },
+  "dependencies": {
+    "astro": "7.3.8",
+    "markdown-it": "14.1.1",
+    "sanitize-html": "2.17.0",
+    "yaml": "2.8.3"
+  }
+}

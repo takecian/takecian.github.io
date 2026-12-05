@@ -1,0 +1,92 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { execFileSync } from 'node:child_process';
+import { publishedBaseline, isRelease } from '../src/lib/pages-release.mjs';
+import { allEntries, entries, renderEntry, routeFile } from '../src/lib/legacy-content.mjs';
+
+const read = (relative) => fs.readFileSync('dist/'+relative,'utf8');
+const responses = (paths) => paths.filter((path) => !fs.existsSync('dist/'+path));
+
+test('source files are unchanged and all public content builds at its original path', () => {
+  assert.equal(execFileSync('git',['diff','--name-only','HEAD','--','content/'],{encoding:'utf8'}),'');
+  assert(entries.some((entry)=>!entry.isMarkdown));
+  assert.deepEqual(responses(entries.map((entry)=>routeFile(entry.url))),[]);
+  const page=read('posts/2026-05-31_diary/index.html');
+  assert.match(page,/2026年5月/);
+  assert.match(page,/https:\/\/takecian\.github\.io\/posts\/2026-05-31_diary\//);
+  if (isRelease) assert.doesNotMatch(page, /noindex,nofollow/);
+  else assert.match(page,/noindex,nofollow/);
+  assert.match(read('posts/2013-09-15-post-19/index.html'),/<article/);
+});
+test('drafts do not appear on their URLs, index, RSS or alternate old path', () => {
+  const excluded=allEntries.filter((entry)=>entry.excluded);
+  for (const entry of excluded) {
+    const file=routeFile(entry.url);
+    assert(!fs.existsSync('dist/'+file));
+    assert(!fs.existsSync('dist/public/'+file));
+    for (const list of ['index.html','index.xml','posts/index.html'])
+      assert(!read(list).includes(entry.url));
+  }
+});
+test('Hugo image and internal link shortcodes are handled without unfinished shortcodes', () => {
+  const issues=[];
+  entries.forEach((entry)=>renderEntry(entry,issues));
+  assert.deepEqual(issues,[]);
+  assert.match(read('posts/2022-10-21_diary/index.html'), /<figure[^>]*><img[^>]+20221021_books\.jpg/);
+  assert.match(read('posts/2018-05-30-build-log/index.html'), /href="\/posts\/2018-05-27-own-keyboard\//);
+});
+test('all non-hidden published URLs from the baseline are retained (except explicit drafts)', () => {
+  const excluded=new Set(allEntries.filter((entry)=>entry.excluded).flatMap((entry)=>[routeFile(entry.url),'public/'+routeFile(entry.url)]));
+  const published=execFileSync('git',['ls-tree','-rz','--name-only',process.env.ASTRO_PAGES_BASELINE||publishedBaseline],{encoding:'utf8'}).split('\0')
+    .filter((f)=>f&&!f.split('/').some((part)=>part.startsWith('.')||part==='private-local')&&!excluded.has(f));
+  assert.deepEqual(responses(published),[]);
+  for (const route of ['my-tv-side-control/privacy/index.html','my-tv-side-control/support/index.html','delayed-camera/privacy/index.html','my-tv-side-control/privacy/demo.mp4']) {
+    const fromGit=execFileSync('git',['rev-parse',(process.env.ASTRO_PAGES_BASELINE||publishedBaseline)+':'+route],{encoding:'utf8'}).trim();
+    assert.equal(execFileSync('git',['hash-object','dist/'+route],{encoding:'utf8'}).trim(),fromGit,route);
+  }
+  assert.match(read('index.xml'),/<rss version="2\.0"(?:\s|>)/);
+});
+
+test('main RSS endpoints do not replay existing item identifiers', () => {
+  const omit=new Set(allEntries.filter((entry)=>entry.excluded).map((entry)=>'https://takecian.github.io'+entry.url));
+  for (const name of ['index.xml','posts/index.xml']) {
+    const legacy=execFileSync('git',['show',publishedBaseline+':'+name],{encoding:'utf8'});
+    const guids=(text)=>[...text.matchAll(/<guid\b[^>]*>([^<]+)<\/guid>/g)].map((m)=>m[1]);
+    const current=guids(read(name));
+    assert.equal(new Set(current).size,current.length);
+    for(const guid of guids(legacy)) if (!omit.has(guid)) assert(current.includes(guid),guid);
+    assert(read(name).match(/<item>[\s\S]*?<description>[\s\S]*?<\/description>/));
+  }
+});
+test('homepage stays compact and both paginated archives reach older dates', () => {
+  assert.match(read('index.html'),/<h1 id="entries"[^>]*>最近の記事<\/h1>/);
+  assert.doesNotMatch(read('index.html'),/日記と、|暮らしのこと、ソフトウェアのこと/);
+  assert.match(read('page/2/index.html'),/href="\/page\/3\//);
+  assert.match(read('posts/page/8/index.html'),/href="\/posts\/page\/7\//);
+  const paged=(f)=>[...read(f).matchAll(/<a href="(\/posts\/[^/]+\/)"/g)].map((m)=>m[1]).filter(x=>/\/\d/.test(x));
+  assert.equal(paged('posts/index.html').length,10);
+  assert.equal(paged('posts/page/2/index.html').length,10);
+  assert(paged('posts/page/2/index.html').every((url)=>!paged('posts/index.html').includes(url)));
+});
+test('release index policy and production sitemap are consistent', () => {
+  assert.match(read('robots.txt'), isRelease ? /Allow: \// : /Disallow: \//);
+  assert.equal(read('.nojekyll'),'');
+  const routes=[...read('sitemap.xml').matchAll(/<loc>([^<]+)<\/loc>/g)].map((m)=>new URL(m[1]).pathname);
+  assert(routes.length>=100);
+  assert(routes.every((url)=>fs.existsSync('dist/'+routeFile(decodeURIComponent(url)))));
+  const old = execFileSync('git',['show',publishedBaseline+':sitemap.xml'],{encoding:'utf8'});
+  const known = new Set(routes);
+  const omitted = new Set(allEntries.filter((entry)=>entry.excluded).map((entry)=>new URL(entry.url,'https://takecian.github.io').pathname));
+  for (const match of old.matchAll(/<loc>([^<]+)<\/loc>/g)) {
+    const pathname = new URL(match[1]).pathname;
+    if (!omitted.has(pathname)) assert(known.has(pathname),pathname);
+  }
+  for(const entry of allEntries.filter((entry)=>entry.excluded)) assert(!routes.includes(entry.url));
+});
+
+test('XML parser accepts both RSS documents and the sitemap', () => {
+  execFileSync('python3',['-c',
+    'from xml.etree import ElementTree as ET; import sys; [ET.parse(path) for path in sys.argv[1:]]',
+    'dist/index.xml','dist/posts/index.xml','dist/sitemap.xml']);
+});

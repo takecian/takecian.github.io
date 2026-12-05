@@ -1,0 +1,17 @@
+---
+layout: post
+title: "post-157"
+date: 2013-12-29 00:00:00 +0900
+categories: []
+tags: []
+status: publish
+type: post
+onmenu: false
+---
+<p>タイトルの通り。何もしないと Heroku では rake assets:precomplie 時には環境変数が参照できない。</p>
+<p>Rails アプリのルートディレクトリ上で、</p>
+<p>[code lang="ruby"]<br />
+heroku labs:enable user-env-compile -a myapp<br />
+[/code]</p>
+<p>参考：<br />
+<a href="https://devcenter.heroku.com/articles/labs-user-env-compile" title="https://devcenter.heroku.com/articles/labs-user-env-compile">https://devcenter.heroku.com/articles/labs-user-env-compile</a></p>

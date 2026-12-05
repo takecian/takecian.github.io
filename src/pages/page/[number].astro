@@ -1,0 +1,8 @@
+---
+import Archive from '../../components/Archive.astro';
+import { pageCount } from '../../lib/legacy-content.mjs';
+export function getStaticPaths() {
+  return Array.from({length:pageCount},(_,i)=>({params:{number:String(i+1)},props:{number:i+1}}));
+}
+---
+<Archive number={Astro.props.number} />

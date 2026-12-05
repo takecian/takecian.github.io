@@ -1,0 +1,12 @@
+# Transitional safety while master root is still the legacy Pages source.
+# Astro Actions deploy only dist and do not use this Jekyll config.
+exclude:
+  - content
+  - src
+  - static
+  - Scripts
+  - tests
+  - astro.config.mjs
+  - package.json
+  - package-lock.json
+  - MIGRATION-ASTRO.md

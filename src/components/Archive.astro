@@ -1,0 +1,23 @@
+---
+import Shell from '../layouts/Shell.astro';
+import EntryList from './EntryList.astro';
+import { posts, pageCount, perPage } from '../lib/legacy-content.mjs';
+const { number = 1, inPosts = false } = Astro.props;
+const first = inPosts ? '/posts/' : '/';
+const page = (n: number) => (n === 1 ? first : first+'page/'+n+'/');
+const items = posts.slice((number-1)*perPage,number*perPage);
+---
+<Shell title={number === 1 && !inPosts ? 'takecian' : '記事一覧'+(number>1?' '+number:'')} kind="Diary" canonical={page(number)}>
+  <section class="archive" aria-labelledby="entries">
+    <h1 id="entries">{number === 1 && !inPosts ? '最近の記事' : '記事一覧'}</h1>
+    <EntryList items={items} />
+  </section>
+  {pageCount>1 && <nav aria-label="記事のページ" class="pager">
+    {Array.from({length:pageCount},(_,index)=>index+1).map((i)=><a href={page(i)} aria-label={i+'ページ'} aria-current={i===number ? 'page' : undefined}>{i}</a>)}
+  </nav>}
+</Shell>
+<style>
+  .archive{padding-top:clamp(1.5rem,5vw,3rem)}
+  .archive h1{font-size:clamp(1.5rem,4vw,2rem);margin:0 0 .65rem}
+  .pager{display:flex;gap:.7rem;margin-top:1.5rem}.pager a{border:1px solid var(--line);min-width:2.5rem;text-align:center;padding:.25rem;border-radius:.3rem}.pager a[aria-current]{background:var(--wash);font-weight:750}
+</style>

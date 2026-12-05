@@ -1,0 +1,69 @@
+---
+import { isRelease } from "../lib/pages-release.mjs";
+const { title, kind = 'ページ', canonical = Astro.url.pathname, description = 'takecianの日記・個人開発メモ。' } = Astro.props;
+const nav = [['/posts/','Posts'],['/work/work/','Work'],['/note/','Note'],['/about/about/','About']];
+const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/')[1]+'/');
+---
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  {!isRelease && <meta name="robots" content="noindex,nofollow">}
+  <meta name="description" content={description}>
+  <meta name="theme-color" content="#f7f6f2">
+  <link rel="canonical" href={new URL(canonical, Astro.site)}>
+  <link rel="alternate" type="application/rss+xml" href="/index.xml" title="takecian RSS">
+  <title>{title === 'takecian' ? 'takecian · Diary' : title + ' · takecian'}</title>
+</head>
+<body>
+  <a class="skip" href="#main">本文へ</a>
+  <header class="site-header frame">
+    <a class="wordmark" href="/"><img src="/images/avatar.jpg" alt="" width="32" height="32"><span>takecian<span class="wordmark-detail"> / diary</span></span></a>
+    <nav aria-label="メインメニュー">
+      {nav.map(([href,label]) => <a href={href} aria-current={active(href) ? 'location' : undefined}>{label}</a>)}
+    </nav>
+  </header>
+  <main class="frame" id="main"><slot /></main>
+  <footer class="frame site-footer">
+    <div><strong>takecian</strong><span> · {kind}</span></div>
+    <a href="/index.xml">RSS ↗</a>
+  </footer>
+</body>
+</html>
+<style is:global>
+  :root{color-scheme:light dark;--paper:#f7f6f2;--white:#fffefa;--text:#202020;--sub:#555c56;--line:#dcded5;--green:#24563e;--wash:#e8ede3;font-family:system-ui,-apple-system,"Hiragino Sans","Yu Gothic",sans-serif}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--paper);color:var(--text);line-height:1.7}
+  a{color:var(--green);text-underline-offset:.2em}
+  a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+  h1,h2,h3{line-height:1.3;overflow-wrap:anywhere}
+  img{max-width:100%;height:auto;vertical-align:middle}
+  .frame{width:min(calc(100% - 2.5rem),52rem);margin-inline:auto}
+  .site-header{display:flex;align-items:center;justify-content:space-between;min-height:5.4rem;gap:1rem;border-bottom:1px solid var(--line)}
+  .site-header nav{display:flex;gap:clamp(.65rem,2vw,1.5rem);flex-wrap:wrap}
+  .site-header nav a{color:var(--sub);font-size:.95rem;text-decoration:none;padding-block:.4rem}
+  .site-header nav a:hover,.site-header nav a[aria-current]{color:var(--green);text-decoration:underline}
+  .wordmark{display:flex;align-items:center;gap:.65rem;font-weight:750;color:var(--text);text-decoration:none;white-space:nowrap}
+  .wordmark img{border-radius:50%}
+  .wordmark-detail,.site-footer span{color:var(--sub);font-weight:400}
+  .site-footer{display:flex;justify-content:space-between;padding-block:1.5rem;margin-top:4rem;border-top:1px solid var(--line);font-size:.9rem}
+  .skip{position:absolute;transform:translateY(-150%);background:var(--white);padding:.5rem}
+  .skip:focus{transform:none}
+  .kicker{color:var(--green);text-transform:uppercase;font-size:.8rem;letter-spacing:.14em;font-weight:750}
+  .prose{max-width:46rem;overflow-wrap:anywhere}
+  .prose pre,.prose table{max-width:100%;overflow:auto}
+  .prose pre{padding:1rem;background:var(--wash);border-radius:.4rem}
+  .prose pre code{overflow-wrap:normal}
+  .prose table{display:block;border-collapse:collapse}
+  .prose td,.prose th{border:1px solid var(--line);padding:.45rem}
+  .prose blockquote{margin-inline:0;padding-inline:1rem;border-inline-start:3px solid var(--line)}
+  .prose figure{margin:1.5rem auto}
+  .prose figure img,.prose p>img{border-radius:.35rem}
+  .prose figure.figure-50{max-width:min(100%,25rem)}
+  .prose figure.figure-75{max-width:min(100%,36rem)}
+  .prose figcaption{color:var(--sub);font-size:.9rem;margin-top:.5rem}
+  .prose .external-content a{background:var(--wash);border-radius:.35rem;padding:.3rem .6rem;display:inline-block}
+  @media (max-width:32rem){.site-header{align-items:flex-start;flex-direction:column;justify-content:center;gap:.4rem;padding-block:.8rem}.wordmark-detail{display:none}}
+  @media (prefers-color-scheme: dark){:root{--paper:#1b211d;--white:#222b25;--text:#efece5;--sub:#bec8bf;--line:#48534b;--green:#b1dbc0;--wash:#2f3e33}}
+</style>

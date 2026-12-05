@@ -1,0 +1,3061 @@
+{
+  "year": 2026,
+  "checkedAt": "2026-10-11",
+  "scope": "大学・実行委員会の公式発表で2026年の日程を確認できた学園祭を掲載。全国を網羅するものではありません。",
+  "notice": "日程・公開時間・入場条件は変更される場合があります。来場前に必ず公式サイトで最新情報をご確認ください。掲載は原則として本祭の日程です。",
+  "festivals": [
+    {
+      "id": "omu-futabasai-2026",
+      "university": "大阪公立大学",
+      "name": "第21回ふたば祭",
+      "campus": "杉本キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-04-11",
+      "endDate": "2026-04-12",
+      "dates": [
+        "2026-04-11",
+        "2026-04-12"
+      ],
+      "officialUrl": "https://ginnansai.com/futaba_fes/",
+      "sourceUrl": "https://ginnansai.com/futaba_fes/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "osaka-ichosai-2026",
+      "university": "大阪大学",
+      "name": "いちょう祭2026",
+      "campus": "豊中キャンパス・吹田キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-05-01",
+      "endDate": "2026-05-02",
+      "dates": [
+        "2026-05-01",
+        "2026-05-02"
+      ],
+      "officialUrl": "https://icho.daigakusai.osaka-u.ac.jp/",
+      "sourceUrl": "https://icho.daigakusai.osaka-u.ac.jp/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "ynu-seiryosai-2026",
+      "university": "横浜国立大学",
+      "name": "清陵祭2026",
+      "campus": "常盤台キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-05-16",
+      "endDate": "2026-05-17",
+      "dates": [
+        "2026-05-16",
+        "2026-05-17"
+      ],
+      "officialUrl": "https://ynu-fes.yokohama/26/seiryo/about",
+      "sourceUrl": "https://ynu-fes.yokohama/26/seiryo/about",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "utokyo-mayfes-2026",
+      "university": "東京大学",
+      "name": "第99回五月祭",
+      "campus": "本郷・弥生キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-05-17",
+      "endDate": "2026-05-17",
+      "dates": [
+        "2026-05-17"
+      ],
+      "officialUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0508_00144.html",
+      "sourceUrl": "https://www.u-tokyo.ac.jp/focus/ja/articles/z0508_00144.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。当初5月16日・17日の予定でしたが、16日の全企画中止が公式発表され、17日に再開しました。"
+    },
+    {
+      "id": "omu-yukosai-2026",
+      "university": "大阪公立大学",
+      "name": "第65回友好祭",
+      "campus": "中百舌鳥キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-05-23",
+      "endDate": "2026-05-24",
+      "dates": [
+        "2026-05-23",
+        "2026-05-24"
+      ],
+      "officialUrl": "https://yuukousai.jp/shitumon.html",
+      "sourceUrl": "https://yuukousai.jp/shitumon.html",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "meijigakuin-totsukamatsuri-2026",
+      "university": "明治学院大学",
+      "name": "第29回戸塚まつり",
+      "campus": "横浜キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-05-23",
+      "endDate": "2026-05-24",
+      "dates": [
+        "2026-05-23",
+        "2026-05-24"
+      ],
+      "officialUrl": "https://www.meijigakuin.ac.jp/campuslife/festa/",
+      "sourceUrl": "https://www.meijigakuin.ac.jp/campuslife/festa/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "tuat-satsukisai-2026",
+      "university": "東京農工大学",
+      "name": "第4回皐槻祭",
+      "campus": "小金井キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-05-24",
+      "endDate": "2026-05-24",
+      "dates": [
+        "2026-05-24"
+      ],
+      "officialUrl": "https://tuat-tech-fes.com/",
+      "sourceUrl": "https://tuat-tech-fes.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "kansai-takatsuki-2026",
+      "university": "関西大学",
+      "name": "高槻キャンパス祭2026",
+      "campus": "高槻キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-05-31",
+      "endDate": "2026-05-31",
+      "officialUrl": "https://www.kansai-u.ac.jp/ja/about/pr/topics/2026/06/post_92578.html?stt_lang=ja",
+      "sourceUrl": "https://www.kansai-u.ac.jp/ja/about/pr/topics/2026/06/post_92578.html?stt_lang=ja",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-05-31"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "hokudaisai-2026",
+      "university": "北海道大学",
+      "name": "第68回北大祭",
+      "campus": "札幌キャンパス",
+      "prefecture": "北海道",
+      "region": "北海道",
+      "startDate": "2026-06-05",
+      "endDate": "2026-06-07",
+      "dates": [
+        "2026-06-05",
+        "2026-06-06",
+        "2026-06-07"
+      ],
+      "officialUrl": "https://hokudaisai.com/news/index.php",
+      "sourceUrl": "https://hokudaisai.com/news/index.php",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "nagoya-meidaisai-2026",
+      "university": "名古屋大学",
+      "name": "第67回名大祭",
+      "campus": "東山キャンパス",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "startDate": "2026-06-11",
+      "endDate": "2026-06-14",
+      "dates": [
+        "2026-06-11",
+        "2026-06-12",
+        "2026-06-13",
+        "2026-06-14"
+      ],
+      "officialUrl": "https://meidaisai.com/67th/",
+      "sourceUrl": "https://meidaisai.com/67th/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "hitotsubashi-kodairasai-2026",
+      "university": "一橋大学",
+      "name": "第29回KODAIRA祭",
+      "campus": "国立キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-06-13",
+      "endDate": "2026-06-14",
+      "dates": [
+        "2026-06-13",
+        "2026-06-14"
+      ],
+      "officialUrl": "https://www.cm.hit-u.ac.jp/hitmagazine/2026/07/2700029kodaira.html",
+      "sourceUrl": "https://www.cm.hit-u.ac.jp/hitmagazine/2026/07/2700029kodaira.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "kansai-muse-2026",
+      "university": "関西大学",
+      "name": "第9回高槻ミューズキャンパス祭",
+      "campus": "高槻ミューズキャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-06-21",
+      "endDate": "2026-06-21",
+      "officialUrl": "https://www.kansai-u.ac.jp/ja/about/pr/topics/2026/06/post_92727.html",
+      "sourceUrl": "https://www.kansai-u.ac.jp/ja/about/pr/topics/2026/06/post_92727.html",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-06-21"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "kansai-sakai-2026",
+      "university": "関西大学",
+      "name": "堺キャンパス祭2026",
+      "campus": "堺キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-06-28",
+      "endDate": "2026-06-28",
+      "officialUrl": "https://www.kansai-u.ac.jp/Fc_hw/campusfes/index.html",
+      "sourceUrl": "https://www.kansai-u.ac.jp/Fc_hw/2026/05/2026-3.html",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-06-28"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "keio-tanabata-2026",
+      "university": "慶應義塾大学",
+      "name": "第37回七夕祭",
+      "campus": "湘南藤沢キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-07-04",
+      "endDate": "2026-07-05",
+      "officialUrl": "https://www.tanabata-fes.com/",
+      "sourceUrl": "https://www.keio.ac.jp/ja/student-life/festival/",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-07-04",
+        "2026-07-05"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "keio-yagami-2026",
+      "university": "慶應義塾大学",
+      "name": "第27回矢上祭",
+      "campus": "矢上キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-09-19",
+      "endDate": "2026-09-20",
+      "officialUrl": "https://yagamifes.com/27",
+      "sourceUrl": "https://www.keio.ac.jp/ja/student-life/festival/",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-09-19",
+        "2026-09-20"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "ryudaisai-2026",
+      "university": "琉球大学",
+      "name": "第75回琉大祭",
+      "campus": "千原キャンパス",
+      "prefecture": "沖縄県",
+      "region": "九州・沖縄",
+      "startDate": "2026-09-26",
+      "endDate": "2026-09-27",
+      "dates": [
+        "2026-09-26",
+        "2026-09-27"
+      ],
+      "officialUrl": "https://www.u-ryukyu.ac.jp/news/96831/",
+      "sourceUrl": "https://www.u-ryukyu.ac.jp/news/96831/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "omu-chinomori-festa-2026",
+      "university": "大阪公立大学",
+      "name": "知の森フェスタ2026",
+      "campus": "森之宮キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-09-27",
+      "endDate": "2026-09-27",
+      "dates": [
+        "2026-09-27"
+      ],
+      "officialUrl": "https://morinomiya-fest.omu-zichikai.jp/",
+      "sourceUrl": "https://www.omu.ac.jp/event/entry-05366.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "obirin-ohinasai-2026",
+      "university": "桜美林大学",
+      "name": "第4回桜日向祭",
+      "campus": "東京ひなたやまキャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-03",
+      "endDate": "2026-10-04",
+      "dates": [
+        "2026-10-03",
+        "2026-10-04"
+      ],
+      "officialUrl": "https://www.obirin.ac.jp/event/year_2026/lo4e4n000ohinasai26.html",
+      "sourceUrl": "https://www.obirin.ac.jp/event/year_2026/lo4e4n000ohinasai26.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "keio-yotsuya-2026",
+      "university": "慶應義塾大学",
+      "name": "第48回四谷祭",
+      "campus": "信濃町キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-03",
+      "endDate": "2026-10-04",
+      "officialUrl": "https://yotsuyafes.keio-zenkyo.net/",
+      "sourceUrl": "https://www.keio.ac.jp/ja/student-life/festival/",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-10-03",
+        "2026-10-04"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "kansai-suita-mirai-2026",
+      "university": "関西大学",
+      "name": "吹田みらいキャンパス祭＆関大みらい～ねフェスタ",
+      "campus": "吹田みらいキャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-10-03",
+      "endDate": "2026-10-03",
+      "officialUrl": "https://ku-bdsfes.pages.dev/",
+      "sourceUrl": "https://www.kansai-u.ac.jp/bds/news/2026/09/post-43.html",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-10-03"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": "2026年の開催は終了しました。"
+    },
+    {
+      "id": "sagamihara-fes-2026",
+      "university": "青山学院大学",
+      "name": "第24回相模原祭",
+      "campus": "相模原キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11"
+      ],
+      "officialUrl": "https://www.aoyama.ac.jp/post05/2026/event_20261008_01?wovn=en",
+      "sourceUrl": "https://www.aoyama.ac.jp/post05/2026/event_20261008_01?wovn=en",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "yamagata-azumasai-2026",
+      "university": "山形大学",
+      "name": "第32回吾妻祭",
+      "campus": "米沢キャンパス・米沢女子短期大学",
+      "prefecture": "山形県",
+      "region": "東北",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://www.yamagata-u.ac.jp/jp/festival/festival2026/",
+      "sourceUrl": "https://www.yamagata-u.ac.jp/jp/festival/festival2026/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10日は米沢女子短期大学、11・12日は山形大学米沢キャンパスで開催。"
+    },
+    {
+      "id": "gunma-guntousai-2026",
+      "university": "群馬大学",
+      "name": "群桐祭",
+      "campus": "桐生キャンパス",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11"
+      ],
+      "officialUrl": "https://www.gunma-u.ac.jp/studentlife/stu007/g2033",
+      "sourceUrl": "https://www.gunma-u.ac.jp/studentlife/stu007/g2033",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "toyama-sokisai-2026",
+      "university": "富山大学",
+      "name": "創己祭2026",
+      "campus": "高岡キャンパス",
+      "prefecture": "富山県",
+      "region": "中部",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11"
+      ],
+      "officialUrl": "https://www.u-toyama.ac.jp/event/141038/",
+      "sourceUrl": "https://www.u-toyama.ac.jp/event/141038/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜16:30。"
+    },
+    {
+      "id": "tottori-fumonsai-2026",
+      "university": "鳥取大学",
+      "name": "第62回風紋祭",
+      "campus": "鳥取キャンパス",
+      "prefecture": "鳥取県",
+      "region": "中国",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://www.fumonsai.jp/",
+      "sourceUrl": "https://www.tottori-u.ac.jp/news/post-1152.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10・11日は10:00〜18:00、12日は10:00〜16:00。10日の模擬店は11:00開始。"
+    },
+    {
+      "id": "socu-ryuosai-2026",
+      "university": "山陽小野田市立山口東京理科大学",
+      "name": "第31回竜王祭",
+      "campus": "大学構内（山陽小野田市）",
+      "prefecture": "山口県",
+      "region": "中国",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11"
+      ],
+      "officialUrl": "https://www.socu.ac.jp/news/2026/09/post-944.html",
+      "sourceUrl": "https://www.socu.ac.jp/news/2026/09/post-944.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "駐車台数に限りがあるため公共交通機関などの利用にご協力ください。"
+    },
+    {
+      "id": "keio-shibakyo-2026",
+      "university": "慶應義塾大学",
+      "name": "第19回芝共薬祭",
+      "campus": "芝共立キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "officialUrl": "https://www.gakuyukai-keio.org/shibakyouyakusai",
+      "sourceUrl": "https://www.keio.ac.jp/ja/student-life/festival/",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "science-tokyo-koudaisai-2026",
+      "university": "東京科学大学",
+      "name": "工大祭2026",
+      "campus": "大岡山キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-10",
+      "endDate": "2026-10-11",
+      "dates": [
+        "2026-10-10",
+        "2026-10-11"
+      ],
+      "officialUrl": "https://koudaisai.jp/",
+      "sourceUrl": "https://koudaisai.jp/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "aiu-fes-2026",
+      "university": "国際教養大学",
+      "name": "第23回AIU祭",
+      "campus": "雄和キャンパス",
+      "prefecture": "秋田県",
+      "region": "東北",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://aiufestival.aiu.ac.jp/2026tilt/%E5%A0%B4%E6%89%80%E3%83%BB%E6%97%A5%E7%A8%8B-2/",
+      "sourceUrl": "https://aiufestival.aiu.ac.jp/2026tilt/%E5%A0%B4%E6%89%80%E3%83%BB%E6%97%A5%E7%A8%8B-2/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "nodai-okhotsk-2026",
+      "university": "東京農業大学",
+      "name": "第38回オホーツク収穫祭",
+      "campus": "北海道オホーツクキャンパス",
+      "prefecture": "北海道",
+      "region": "北海道",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://www.okhotsksyukakusai.info/",
+      "sourceUrl": "https://www.nodai.ac.jp/campus/festival/2021/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://www.okhotsksyukakusai.info/"
+      ]
+    },
+    {
+      "id": "shimane-shofusai-2026",
+      "university": "島根大学",
+      "name": "第76回淞風祭",
+      "campus": "松江キャンパス",
+      "prefecture": "島根県",
+      "region": "中国",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://shimane-fes.jp/",
+      "sourceUrl": "https://www.shimane-u.ac.jp/docs/2026100200018/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "11日は9:30〜18:00、12日は9:30〜16:00。一般来場者の学内駐車不可（車いす用駐車場あり）。"
+    },
+    {
+      "id": "nagasaki-katafuchi-2026",
+      "university": "長崎大学",
+      "name": "片淵祭2026",
+      "campus": "片淵キャンパス",
+      "prefecture": "長崎県",
+      "region": "九州・沖縄",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-11",
+      "dates": [
+        "2026-10-11"
+      ],
+      "officialUrl": "https://www.econ.nagasaki-u.ac.jp/news/4134/",
+      "sourceUrl": "https://www.econ.nagasaki-u.ac.jp/news/4134/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "15:00〜20:00。入場無料。地域の方も参加できます。"
+    },
+    {
+      "id": "hokudai-hokusuifes-2026",
+      "university": "北海道大学",
+      "name": "北水祭",
+      "campus": "函館キャンパス",
+      "prefecture": "北海道",
+      "region": "北海道",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://hokusuifes.wixsite.com/hokusui-hp",
+      "sourceUrl": "https://www2.fish.hokudai.ac.jp/infomation/29895/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "icu-fes-2026",
+      "university": "国際基督教大学",
+      "name": "ICU祭2026",
+      "campus": "三鷹キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-11",
+      "endDate": "2026-10-12",
+      "dates": [
+        "2026-10-11",
+        "2026-10-12"
+      ],
+      "officialUrl": "https://icu-fes.com/",
+      "sourceUrl": "https://www.icu.ac.jp/events/2026_icublue_rose.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "shindaisai-2026",
+      "university": "新潟大学",
+      "name": "第67回新大祭",
+      "campus": "五十嵐キャンパス",
+      "prefecture": "新潟県",
+      "region": "中部",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.niigata-u.ac.jp/news/event/2026/1245050/",
+      "sourceUrl": "https://www.niigata-u.ac.jp/news/event/2026/1245050/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "17日は10:00〜18:30、18日は10:00〜17:00。一部ライブは有料・入場券制。",
+      "additionalSources": [
+        "https://www.niigata-u.ac.jp/event/week2026/date.html"
+      ]
+    },
+    {
+      "id": "shinonomesai-2026",
+      "university": "信州大学",
+      "name": "東雲祭",
+      "campus": "上田キャンパス",
+      "prefecture": "長野県",
+      "region": "中部",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-17",
+      "dates": [
+        "2026-10-17"
+      ],
+      "officialUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "来場者用駐車場なし。公共交通機関をご利用ください。"
+    },
+    {
+      "id": "iwate-kozukatasai-2026",
+      "university": "岩手大学",
+      "name": "第77回不来方祭",
+      "campus": "上田キャンパス",
+      "prefecture": "岩手県",
+      "region": "東北",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.iwate-u.ac.jp/info/event/2026/09/008076.html",
+      "sourceUrl": "https://www.iwate-u.ac.jp/info/event/2026/09/008076.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜16:00。公共交通機関をご利用ください。"
+    },
+    {
+      "id": "toyama-iyakufes-2026",
+      "university": "富山大学",
+      "name": "医薬祭2026",
+      "campus": "杉谷キャンパス",
+      "prefecture": "富山県",
+      "region": "中部",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.u-toyama.ac.jp/event/141038/",
+      "sourceUrl": "https://www.u-toyama.ac.jp/event/141038/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "17日は10:00〜18:00、18日は10:00〜17:00。"
+    },
+    {
+      "id": "bunri-bunrisai-2026",
+      "university": "徳島文理大学",
+      "name": "文理祭",
+      "campus": "高松駅キャンパス",
+      "prefecture": "香川県",
+      "region": "四国",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.bunri-u.ac.jp/campus-life/life-support/festival/",
+      "sourceUrl": "https://www.bunri-u.ac.jp/campus-life/life-support/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kochi-tech-fff-2026",
+      "university": "高知工科大学",
+      "name": "Flying Fish Festival 2026",
+      "campus": "香美キャンパス",
+      "prefecture": "高知県",
+      "region": "四国",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.kochi-tech.ac.jp/event/2026/007115.html",
+      "sourceUrl": "https://www.kochi-tech.ac.jp/event/2026/007115.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kinjo-fes-2026",
+      "university": "金城大学・金城大学短期大学部",
+      "name": "第50回金城祭",
+      "campus": "笠間キャンパス",
+      "prefecture": "石川県",
+      "region": "中部",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.kinjo.ac.jp/festival/",
+      "sourceUrl": "https://www.kinjo.ac.jp/festival/data/pamphlet.pdf",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜16:00。日程は公式パンフレットの表紙で確認。"
+    },
+    {
+      "id": "ncu-geikosai-2026",
+      "university": "名古屋市立大学",
+      "name": "芸工祭",
+      "campus": "北千種キャンパス",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://www.nagoya-cu.ac.jp/education/campus-life/festival/",
+      "sourceUrl": "https://www.nagoya-cu.ac.jp/education/campus-life/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "science-tokyo-ochanomizusai-2026",
+      "university": "東京科学大学",
+      "name": "第75回お茶の水祭",
+      "campus": "湯島キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "officialUrl": "https://ochasai.net/",
+      "sourceUrl": "https://www.isct.ac.jp/ja/news/tyevg6zwl9nz",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "hosei-tamasai-2026",
+      "university": "法政大学",
+      "name": "第79回多摩祭（自主法政祭多摩地区）",
+      "campus": "多摩キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-17",
+      "endDate": "2026-10-18",
+      "officialUrl": "https://www.hosei-tamafes.com/",
+      "sourceUrl": "https://www.hosei.ac.jp/campuslife/club/daigakusai/",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-10-17",
+        "2026-10-18"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "tohoku-festa-2026",
+      "university": "東北大学",
+      "name": "第78回東北大学祭",
+      "campus": "川内キャンパス",
+      "prefecture": "宮城県",
+      "region": "東北",
+      "startDate": "2026-10-23",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-23",
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.tohoku.ac.jp/japanese/2026/10/event20261009-03-festa.html",
+      "sourceUrl": "https://www.tohoku.ac.jp/japanese/2026/10/event20261009-03-festa.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "事前申込不要。9:00開場。"
+    },
+    {
+      "id": "kobosai-2026",
+      "university": "信州大学",
+      "name": "光芒祭",
+      "campus": "長野（工学）キャンパス",
+      "prefecture": "長野県",
+      "region": "中部",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-24",
+      "dates": [
+        "2026-10-24"
+      ],
+      "officialUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "来場者用駐車場なし。公共交通機関をご利用ください。"
+    },
+    {
+      "id": "hoshiyakufes-2026",
+      "university": "星薬科大学",
+      "name": "第54回 星薬祭",
+      "campus": "星薬科大学（品川区荏原）",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://hoshiyakufes.wixsite.com/mysite",
+      "sourceUrl": "https://www.hoshi.ac.jp/admission/opencampus/",
+      "sourceType": "大学公式・実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "両日10:00〜17:00。学園祭は予約不要（ミニガイダンスは事前申込）。駐車場・駐輪場なし。"
+    },
+    {
+      "id": "kanagawa-festa-2026",
+      "university": "神奈川大学",
+      "name": "第28回神大フェスタ",
+      "campus": "横浜キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.kanagawa-u.ac.jp/campuslife/festival/",
+      "sourceUrl": "https://www.kanagawa-u.ac.jp/campuslife/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "spu-seitosai-2026",
+      "university": "埼玉県立大学",
+      "name": "第28回清透祭",
+      "campus": "越谷キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.spu.ac.jp/life/festival/",
+      "sourceUrl": "https://www.spu.ac.jp/life/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "花火のみ荒天時は11月1日に延期予定。大学祭の開催日は10月24・25日。"
+    },
+    {
+      "id": "yamagata-yatsuminesai-2026",
+      "university": "山形大学",
+      "name": "第60回八峰祭",
+      "campus": "小白川キャンパス",
+      "prefecture": "山形県",
+      "region": "東北",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.yamagata-u.ac.jp/jp/festival/festival2026/",
+      "sourceUrl": "https://www.yamagata-u.ac.jp/jp/festival/festival2026/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "toyama-tomidaisai-2026",
+      "university": "富山大学",
+      "name": "富大祭2026",
+      "campus": "五福キャンパス",
+      "prefecture": "富山県",
+      "region": "中部",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.u-toyama.ac.jp/event/141038/",
+      "sourceUrl": "https://www.u-toyama.ac.jp/event/141038/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "24日は11:00〜18:00、25日は10:00〜17:30。"
+    },
+    {
+      "id": "kanda-hamakaze-2026",
+      "university": "神田外語大学",
+      "name": "第40回浜風祭",
+      "campus": "幕張キャンパス",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.kandagaigo.ac.jp/kuis/main/campuslife/hamasai/",
+      "sourceUrl": "https://www.kandagaigo.ac.jp/kuis/main/campuslife/hamasai/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "24日は10:00〜17:00、25日は10:00〜16:00。"
+    },
+    {
+      "id": "yamanashi-nashiisai-2026",
+      "university": "山梨大学",
+      "name": "梨医祭2026",
+      "campus": "医学部キャンパス",
+      "prefecture": "山梨県",
+      "region": "中部",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.nashiisai.jp/",
+      "sourceUrl": "https://www.nashiisai.jp/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜16:30。"
+    },
+    {
+      "id": "saga-fes-2026",
+      "university": "佐賀大学",
+      "name": "第29回佐賀大学祭",
+      "campus": "本庄キャンパス",
+      "prefecture": "佐賀県",
+      "region": "九州・沖縄",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://saga-uni-fes.com/",
+      "sourceUrl": "https://sagadaipress.saga-u.ac.jp/archives/17519/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://saga-uni-fes.com/"
+      ]
+    },
+    {
+      "id": "bunri-yamashirosai-2026",
+      "university": "徳島文理大学",
+      "name": "山城祭",
+      "campus": "徳島キャンパス",
+      "prefecture": "徳島県",
+      "region": "四国",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.bunri-u.ac.jp/campus-life/life-support/festival/",
+      "sourceUrl": "https://www.bunri-u.ac.jp/campus-life/life-support/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "ページ冒頭の2026年開催日を採用。下部に前年度の情報が残っています。"
+    },
+    {
+      "id": "shiga-hikone-shidaisai-2026",
+      "university": "滋賀大学",
+      "name": "滋大祭2026（秋の部）",
+      "campus": "彦根キャンパス",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.shiga-u.ac.jp/47606/",
+      "sourceUrl": "https://www.shiga-u.ac.jp/47606/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "24日は9:00〜19:00、25日は9:00〜17:00。"
+    },
+    {
+      "id": "ncu-yakugakusai-2026",
+      "university": "名古屋市立大学",
+      "name": "薬学祭",
+      "campus": "田辺通キャンパス",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://www.nagoya-cu.ac.jp/education/campus-life/festival/",
+      "sourceUrl": "https://www.nagoya-cu.ac.jp/education/campus-life/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kwansei-shingetsusai-sanda-2026",
+      "university": "関西学院大学",
+      "name": "新月祭2026（神戸三田）",
+      "campus": "神戸三田キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "startDate": "2026-10-24",
+      "endDate": "2026-10-25",
+      "dates": [
+        "2026-10-24",
+        "2026-10-25"
+      ],
+      "officialUrl": "https://x.com/shingetsusai",
+      "sourceUrl": "https://x.com/shingetsusai/with_replies",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "実行委員会公式Xの2026年開催案内で日程を確認。"
+    },
+    {
+      "id": "waseda-tokosai-2026",
+      "university": "早稲田大学",
+      "name": "所沢キャンパス祭2026",
+      "campus": "所沢キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-10-25",
+      "endDate": "2026-10-25",
+      "officialUrl": "https://tokosai.net/",
+      "sourceUrl": "https://tokosai.net/about.html",
+      "sourceType": "実行委員会公式",
+      "dates": [
+        "2026-10-25"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "chibafes-2026",
+      "university": "千葉大学",
+      "name": "第64回千葉大祭",
+      "campus": "西千葉キャンパス",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://chibafes.com/",
+      "sourceUrl": "https://chibafes.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "入場無料・事前申込不要。一部企画に参加条件や整理券あり。最終日は14:00まで。"
+    },
+    {
+      "id": "meidaisai-2026",
+      "university": "明治大学",
+      "name": "第142回明大祭",
+      "campus": "和泉キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.meidaisai.jp/about",
+      "sourceUrl": "https://www.meidaisai.jp/about",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "準備日・片付け日は含めていません。",
+      "additionalSources": [
+        "https://bokin.meiji.jp/project/meidaisai"
+      ]
+    },
+    {
+      "id": "aoyamasai-2026",
+      "university": "青山学院大学",
+      "name": "青山祭2026",
+      "campus": "青山キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.aoyamafestival.com/",
+      "sourceUrl": "https://www.aoyamafestival.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "shizudaisai-2026",
+      "university": "静岡大学",
+      "name": "静大祭",
+      "campus": "静岡キャンパス",
+      "prefecture": "静岡県",
+      "region": "中部",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://wwp.shizuoka.ac.jp/festa/link/",
+      "sourceUrl": "https://wwp.shizuoka.ac.jp/festa/link/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "同時開催のキャンパスフェスタ（10月31日〜11月1日）とは日程が異なります。"
+    },
+    {
+      "id": "nodai-setagaya-2026",
+      "university": "東京農業大学",
+      "name": "創立135年世田谷キャンパス収穫祭",
+      "campus": "世田谷キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://harvest-fes.com/",
+      "sourceUrl": "https://www.nodai.ac.jp/campus/festival/2021/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "準備・体育祭・片付け日は含めていません。",
+      "additionalSources": [
+        "https://harvest-fes.com/"
+      ]
+    },
+    {
+      "id": "gifu-gidaisai-2026",
+      "university": "岐阜大学",
+      "name": "岐大祭",
+      "campus": "柳戸キャンパス",
+      "prefecture": "岐阜県",
+      "region": "中部",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://gidaisai.jp/",
+      "sourceUrl": "https://www.gifu-u.ac.jp/campus_life/extra_curricular/event.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "omu-ginnansai-2026",
+      "university": "大阪公立大学",
+      "name": "第76回銀杏祭",
+      "campus": "杉本キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://ginnansai.com/ginnan_fes/",
+      "sourceUrl": "https://ginnansai.com/ginnan_fes/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "meiji-ikumeisai-2026",
+      "university": "明治大学",
+      "name": "第26回生明祭",
+      "campus": "生田キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-10-30",
+      "endDate": "2026-11-01",
+      "officialUrl": "https://bokin.meiji.jp/project/ikumeisai",
+      "sourceUrl": "https://bokin.meiji.jp/project/ikumeisai",
+      "sourceType": "大学公式",
+      "dates": [
+        "2026-10-30",
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kyudaisai-2026",
+      "university": "九州大学",
+      "name": "第79回九大祭",
+      "campus": "伊都キャンパス",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://kyudaisai.jp/79th/",
+      "sourceUrl": "https://kyudaisai.jp/79th/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "9:00〜19:00。一部トークショーは有料・チケット制。準備・片付け日は含めていません。"
+    },
+    {
+      "id": "sohosai-2026",
+      "university": "筑波大学",
+      "name": "第52回雙峰祭",
+      "campus": "筑波キャンパス",
+      "prefecture": "茨城県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://sohosai.com/",
+      "sourceUrl": "https://r2-2026.sohosai.com/hp-news/2026%E4%B8%80%E8%88%AC%E4%BC%81%E7%94%BB%E7%94%A8%E5%8B%9F%E9%9B%86%E8%A6%81%E9%A0%85.pdf",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "本祭の日程を掲載。10月30日の準備日・前夜祭は含めていません。",
+      "additionalSources": [
+        "https://www.jvc.sec.tsukuba.ac.jp/projects/%E3%80%902026%E5%B9%B4%E5%BA%A6-%E9%9B%99%E5%B3%B0%E7%A5%AD%E4%BC%81%E7%94%BB%E3%80%91study-with-me-jv-campus/"
+      ]
+    },
+    {
+      "id": "ginreisai-2026",
+      "university": "信州大学",
+      "name": "銀嶺祭",
+      "campus": "松本キャンパス",
+      "prefecture": "長野県",
+      "region": "中部",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "来場者用駐車場なし。公共交通機関をご利用ください。"
+    },
+    {
+      "id": "kanagawa-minatomirai-2026",
+      "university": "神奈川大学",
+      "name": "第6回みなとみらい祭",
+      "campus": "みなとみらいキャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.kanagawa-u.ac.jp/campuslife/festival/",
+      "sourceUrl": "https://www.kanagawa-u.ac.jp/campuslife/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "cuc-mizuhosai-2026",
+      "university": "千葉商科大学",
+      "name": "第76回瑞穂祭",
+      "campus": "市川キャンパス",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.cuc.ac.jp/campus/mizuho/index.html",
+      "sourceUrl": "https://www.cuc.ac.jp/campus/mizuho/index.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜17:00。車での来場はご遠慮ください。"
+    },
+    {
+      "id": "chuo-hakumonsai-tama-2026",
+      "university": "中央大学",
+      "name": "白門祭（多摩）",
+      "campus": "多摩キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "chuo-rikohakumonsai-2026",
+      "university": "中央大学",
+      "name": "理工白門祭",
+      "campus": "後楽園キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "chuo-itlfest-2026",
+      "university": "中央大学",
+      "name": "iTLFest.",
+      "campus": "市ヶ谷田町キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "chuo-hakumonsai-myogadani-2026",
+      "university": "中央大学",
+      "name": "白門祭（茗荷谷）",
+      "campus": "茗荷谷キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceUrl": "https://www.chuo-u.ac.jp/campuslife/hakumon_fes/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "komazawa-autumn-2026",
+      "university": "駒澤大学",
+      "name": "オータムフェスティバル2026",
+      "campus": "駒沢キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.komazawa-u.ac.jp/event/2026/0904-19179.html",
+      "sourceUrl": "https://www.komazawa-u.ac.jp/event/2026/0904-19179.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "hosei-ichigaya-2026",
+      "university": "法政大学",
+      "name": "第79回自主法政祭市ヶ谷地区",
+      "campus": "市ヶ谷キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://hoseifes79ichigaya.tokyo/",
+      "sourceUrl": "https://hoseifes79ichigaya.tokyo/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "shibaura-fes-2026",
+      "university": "芝浦工業大学",
+      "name": "第54回芝浦祭",
+      "campus": "豊洲キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://shibaurasai.jp/",
+      "sourceUrl": "https://shibaurasai.jp/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "nodai-atsugi-2026",
+      "university": "東京農業大学",
+      "name": "第27回厚木キャンパス収穫祭",
+      "campus": "厚木キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.atsugifes.com/",
+      "sourceUrl": "https://www.nodai.ac.jp/campus/festival/2021/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://www.atsugifes.com/"
+      ]
+    },
+    {
+      "id": "obirin-orisai-2026",
+      "university": "桜美林大学",
+      "name": "桜李祭",
+      "campus": "町田キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.obirin.ac.jp/info/year_2026/u1ta3s000007tyky.html",
+      "sourceUrl": "https://www.obirin.ac.jp/info/year_2026/u1ta3s000007tyky.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜18:00。"
+    },
+    {
+      "id": "mie-fes-2026",
+      "university": "三重大学",
+      "name": "第78回三重大学祭",
+      "campus": "上浜キャンパス",
+      "prefecture": "三重県",
+      "region": "近畿",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://miefes.net/",
+      "sourceUrl": "https://miefes.net/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "実行委員会の開催告知を採用。10月30日の準備日・11月2日の後片付け日は含めていません。",
+      "additionalSources": [
+        "https://www.ars.mie-u.ac.jp/r8gyoujiyoteihyou.ver2.pdf"
+      ]
+    },
+    {
+      "id": "nanzan-fes-2026",
+      "university": "南山大学",
+      "name": "南山大学祭",
+      "campus": "名古屋キャンパス",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-02",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02"
+      ],
+      "officialUrl": "https://www.nanzan-u.ac.jp/admission/event/",
+      "sourceUrl": "https://www.nanzan-u.ac.jp/admission/event/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "okayama-tsushimasai-2026",
+      "university": "岡山大学",
+      "name": "岡山大学大学祭（津島祭）",
+      "campus": "津島キャンパス",
+      "prefecture": "岡山県",
+      "region": "中国",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.okayama-u.ac.jp/tp/life/daigakusai.html",
+      "sourceUrl": "https://www.okayama-u.ac.jp/tp/life/daigakusai.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "31日は11:00〜19:00、1日は9:00〜19:00。津島東キャンパス内で開催。学年暦の準備・片付け日を含めず開催案内を採用。"
+    },
+    {
+      "id": "okayama-shikatasai-2026",
+      "university": "岡山大学",
+      "name": "鹿田祭",
+      "campus": "鹿田キャンパス",
+      "prefecture": "岡山県",
+      "region": "中国",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.okayama-u.ac.jp/tp/life/daigakusai.html",
+      "sourceUrl": "https://www.okayama-u.ac.jp/tp/life/daigakusai.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "usp-kofusai-2026",
+      "university": "滋賀県立大学",
+      "name": "第32回湖風祭",
+      "campus": "大学構内（彦根市）",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.usp.ac.jp/nyushi/open/",
+      "sourceUrl": "https://www.usp.ac.jp/nyushi/open/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜19:00。",
+      "additionalSources": [
+        "https://www.usp.ac.jp/life/club/"
+      ]
+    },
+    {
+      "id": "kochi-kuroshiosai-2026",
+      "university": "高知大学",
+      "name": "第76回黒潮祭",
+      "campus": "朝倉キャンパス",
+      "prefecture": "高知県",
+      "region": "四国",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://kuroshio-fes.info/?p=26",
+      "sourceUrl": "https://kuroshio-fes.info/?p=26",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://www.janu.jp/other/index2026.php"
+      ]
+    },
+    {
+      "id": "oita-med-fes-2026",
+      "university": "大分大学",
+      "name": "大分大学医学部祭",
+      "campus": "挾間キャンパス",
+      "prefecture": "大分県",
+      "region": "九州・沖縄",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.med.oita-u.ac.jp/campus/igakubusai2026/index.html",
+      "sourceUrl": "https://www.med.oita-u.ac.jp/campus/igakubusai2026/index.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "大学公式の2026年度医学部祭案内を採用。どなたでも来場できます。"
+    },
+    {
+      "id": "okinawa-okidaisai-2026",
+      "university": "沖縄大学",
+      "name": "第67回沖大祭",
+      "campus": "国場キャンパス",
+      "prefecture": "沖縄県",
+      "region": "九州・沖縄",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://sites.google.com/okinawa-u.ac.jp/okidaisai2020",
+      "sourceUrl": "https://sites.google.com/okinawa-u.ac.jp/okidaisai2020/%E7%AC%AC67%E5%9B%9E%E6%B2%96%E5%A4%A7%E7%A5%AD/%E7%AC%AC67%E5%9B%9E%E6%B2%96%E5%A4%A7%E7%A5%AD%E9%96%8B%E5%82%AC",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "本祭日程のみ掲載。"
+    },
+    {
+      "id": "doshisha-clover-2026",
+      "university": "同志社大学",
+      "name": "第22回同志社クローバー祭",
+      "campus": "京田辺キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "officialUrl": "https://cloverfes.com/",
+      "sourceUrl": "https://cloverfes.com/",
+      "sourceType": "実行委員会公式",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "omu-shirasagisai-2026",
+      "university": "大阪公立大学",
+      "name": "第78回白鷺祭",
+      "campus": "中百舌鳥キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://sagisai.net/",
+      "sourceUrl": "https://sagisai.net/timetable.html",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "gakugei-koganeisai-2026",
+      "university": "東京学芸大学",
+      "name": "第74回小金井祭",
+      "campus": "小金井キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-02",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01",
+        "2026-11-02"
+      ],
+      "officialUrl": "https://www.koganeisai.com/",
+      "sourceUrl": "https://www.u-gakugei.ac.jp/eventc/calendar/2026/10/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "toyo-akabanedai-2026",
+      "university": "東洋大学",
+      "name": "第10回赤羽台祭",
+      "campus": "赤羽台キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "toyo-kawagoe-2026",
+      "university": "東洋大学",
+      "name": "第17回こもれび祭",
+      "campus": "川越キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "toyo-asaka-2026",
+      "university": "東洋大学",
+      "name": "第3回霞祭",
+      "campus": "朝霞キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "toyo-hakusan-2026",
+      "university": "東洋大学",
+      "name": "第62回白山祭",
+      "campus": "白山キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceUrl": "https://www.toyo.ac.jp/campuslife/student_support/circle/festival/index.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "ycu-hamadaisai-2026",
+      "university": "横浜市立大学",
+      "name": "第76回浜大祭",
+      "campus": "金沢八景キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://team.hamadaisai.info/76dantaiinfo/",
+      "sourceUrl": "https://www.yokohama-cu.ac.jp/admissions/event/2026/20261031_hamadai-sai.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "musashi-shirakijisai-2026",
+      "university": "武蔵大学",
+      "name": "第74回白雉祭",
+      "campus": "江古田キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-10-31",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-10-31",
+        "2026-11-01"
+      ],
+      "officialUrl": "https://shirakijisai.com/",
+      "sourceUrl": "https://www.musashi.ac.jp/event/m5vp4o0000006383.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "machikanesai-2026",
+      "university": "大阪大学",
+      "name": "第67回まちかね祭",
+      "campus": "豊中キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://machikanesai.com/26/",
+      "sourceUrl": "https://machikanesai.com/26/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "来場予約不要。一部企画は整理券あり。"
+    },
+    {
+      "id": "kandai-fes-2026",
+      "university": "関西大学",
+      "name": "関西大学統一学園祭2026",
+      "campus": "千里山キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-04",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04"
+      ],
+      "officialUrl": "https://kandai-gakuensai.com/",
+      "sourceUrl": "https://kandai-gakuensai.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "入場無料。11月1日11:00開幕。",
+      "additionalSources": [
+        "https://www.kansai-u.ac.jp/ja/about/pr/events_calendar/",
+        "https://www.kansai-u.ac.jp/gakusei/activity/kandai_sai.html"
+      ]
+    },
+    {
+      "id": "nanakumasai-2026",
+      "university": "福岡大学",
+      "name": "第71回七隈祭",
+      "campus": "七隈キャンパス",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://fukuokauni-sc.com/nanakumasai/",
+      "sourceUrl": "https://fukuokauni-sc.com/nanakumasai/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "一部トークショーは有料・チケット制。10月27日の学外前夜祭ライブは含めていません。"
+    },
+    {
+      "id": "yamagata-kakujusai-2026",
+      "university": "山形大学",
+      "name": "鶴寿祭",
+      "campus": "鶴岡キャンパス",
+      "prefecture": "山形県",
+      "region": "東北",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-11-01"
+      ],
+      "officialUrl": "https://www.yamagata-u.ac.jp/jp/festival/festival2026/",
+      "sourceUrl": "https://www.yamagata-u.ac.jp/jp/festival/festival2026/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "tokai-shonan-2026",
+      "university": "東海大学",
+      "name": "第72回建学祭",
+      "campus": "湘南キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://shonan-kengakusai.com/",
+      "sourceUrl": "https://shonan-kengakusai.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "nara-wu-kotosai-2026",
+      "university": "奈良女子大学",
+      "name": "第75回恋都祭",
+      "campus": "北魚屋キャンパス",
+      "prefecture": "奈良県",
+      "region": "近畿",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://kotofestival.wixsite.com/website",
+      "sourceUrl": "https://kotofestival.wixsite.com/website",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://www.janu.jp/other/index2026.php",
+        "https://camp-fire.jp/projects/922833/view/activities/890279"
+      ]
+    },
+    {
+      "id": "ritsumeikan-kinugasa-2026",
+      "university": "立命館大学",
+      "name": "立命館大学学園祭 衣笠祭典",
+      "campus": "衣笠キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-01",
+      "dates": [
+        "2026-11-01"
+      ],
+      "officialUrl": "https://festival.ritsumei.club/rits-brothers/kic/",
+      "sourceUrl": "https://www.ritsumei.ac.jp/sports-culture/culture/topics/detail/?id=1003",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kokugakuin-wakagisai-2026",
+      "university": "國學院大學",
+      "name": "第144回若木祭",
+      "campus": "渋谷キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://kokugakuin-wakagifes.org/information.html",
+      "sourceUrl": "https://kokugakuin-wakagifes.org/information.html",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "meijigakuin-shirokanesai-2026",
+      "university": "明治学院大学",
+      "name": "白金祭2026",
+      "campus": "白金キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://www.shirokanesai.com/",
+      "sourceUrl": "https://meijigakuin.jp/event/9034/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "tmu-miyakosai-2026",
+      "university": "東京都立大学",
+      "name": "第22回みやこ祭",
+      "campus": "南大沢キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://www.miyakomatsuri.com/",
+      "sourceUrl": "https://www.miyakomatsuri.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "hosei-koganeisai-2026",
+      "university": "法政大学",
+      "name": "第74回小金井祭",
+      "campus": "小金井キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-01",
+      "endDate": "2026-11-03",
+      "officialUrl": "https://koganeisai.hosei-u.com/",
+      "sourceUrl": "https://koganeisai.hosei-u.com/",
+      "sourceType": "実行委員会公式",
+      "dates": [
+        "2026-11-01",
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "rikkyo-spf-2026",
+      "university": "立教大学",
+      "name": "SPF（セントポールズ・フェスティバル）",
+      "campus": "池袋キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-04",
+      "dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04"
+      ],
+      "officialUrl": "https://www.rikkyo.ac.jp/campuslife/support/extracurricular_activities/festival.html",
+      "sourceUrl": "https://www.rikkyo.ac.jp/campuslife/support/extracurricular_activities/festival.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "fumonsai-2026",
+      "university": "国士舘大学",
+      "name": "楓門祭2026",
+      "campus": "世田谷キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-03",
+      "dates": [
+        "2026-11-02",
+        "2026-11-03"
+      ],
+      "officialUrl": "https://www.kokushikan-fumonsai.jp/",
+      "sourceUrl": "https://www.kokushikan-fumonsai.jp/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2日は10:00〜17:00、3日は10:00〜18:00。",
+      "additionalSources": [
+        "https://www.kokushikan.ac.jp/campus_life/activity/2026_campusguide/pageindices/index7.html"
+      ]
+    },
+    {
+      "id": "kindai-ikomasai-2026",
+      "university": "近畿大学",
+      "name": "第78回生駒祭",
+      "campus": "東大阪キャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-04",
+      "dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04"
+      ],
+      "officialUrl": "https://ikomasai.com/about",
+      "sourceUrl": "https://ikomasai.com/about",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜19:00。入場無料。",
+      "additionalSources": [
+        "https://dantai.kindai.ac.jp/"
+      ]
+    },
+    {
+      "id": "sophia-fes-2026",
+      "university": "上智大学",
+      "name": "ソフィア祭2026",
+      "campus": "四谷キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-02",
+      "endDate": "2026-11-04",
+      "dates": [
+        "2026-11-02",
+        "2026-11-03",
+        "2026-11-04"
+      ],
+      "officialUrl": "https://www.sopfes2026.com/",
+      "sourceUrl": "https://www.sopfes2026.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "本祭の日程を掲載。11月1日の前夜祭は含めていません。2・3日は10:00〜16:00、4日は10:00〜15:00。"
+    },
+    {
+      "id": "rikkyo-ivy-2026",
+      "university": "立教大学",
+      "name": "IVY Festa（アイビーフェスタ）",
+      "campus": "新座キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-11-03",
+      "endDate": "2026-11-04",
+      "dates": [
+        "2026-11-03",
+        "2026-11-04"
+      ],
+      "officialUrl": "https://www.rikkyo.ac.jp/campuslife/support/extracurricular_activities/festival.html",
+      "sourceUrl": "https://www.rikkyo.ac.jp/campuslife/support/extracurricular_activities/festival.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "seinan-fes-2026",
+      "university": "西南学院大学",
+      "name": "第77回大学祭 西新百道祭",
+      "campus": "西新キャンパス",
+      "prefecture": "福岡県",
+      "region": "九州・沖縄",
+      "startDate": "2026-11-05",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-05",
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://seinan-festival.jp/",
+      "sourceUrl": "https://seinan-festival.jp/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "一部トークショーはチケット制。各日の企画・公開時間は公式案内をご確認ください。",
+      "additionalSources": [
+        "https://www.seinan-gu.ac.jp/assets/users/5/files/2026/2026gakunenreki.pdf"
+      ]
+    },
+    {
+      "id": "senshu-ohtori-2026",
+      "university": "専修大学",
+      "name": "創立147年鳳祭",
+      "campus": "生田キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://ohtori-senshu.com/",
+      "sourceUrl": "https://ohtori-senshu.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "準備・片付け期間は含めず、公式サイトの開催日を採用。"
+    },
+    {
+      "id": "hirosaki-fes-2026",
+      "university": "弘前大学",
+      "name": "第25回弘前大学総合文化祭",
+      "campus": "文京町キャンパス",
+      "prefecture": "青森県",
+      "region": "東北",
+      "startDate": "2026-11-06",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-06",
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.hirosaki-u.ac.jp/events/117581/",
+      "sourceUrl": "https://www.hirosaki-u.ac.jp/events/117581/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "6日は13:00〜16:00、7・8日は10:00〜16:00。"
+    },
+    {
+      "id": "hiroshima-fes-2026",
+      "university": "広島大学",
+      "name": "第75回広島大学大学祭",
+      "campus": "東広島キャンパス",
+      "prefecture": "広島県",
+      "region": "中国",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.hiroshima-u.ac.jp/nyugaku/news/100458",
+      "sourceUrl": "https://www.hiroshima-u.ac.jp/nyugaku/news/100458",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "総合科学部周辺で開催。大学公式案内では10:00〜20:00。"
+    },
+    {
+      "id": "wasedasai-2026",
+      "university": "早稲田大学",
+      "name": "早稲田祭2026",
+      "campus": "早稲田・戸山キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://wasedasai.net/",
+      "sourceUrl": "https://www.youtube.com/watch?v=itCn4Ucvm6Q",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "日程は運営スタッフ公式の開催告知で確認。一部企画は予約・チケットが必要な場合があります。",
+      "additionalSources": [
+        "https://www.waseda.jp/fsci/gweee/assets/uploads/2026/04/de5cc3d3c5d93aecb2264700e148ec40.pdf",
+        "https://www.waseda.jp/fedu/edu/news/2026/10/09/21193/"
+      ]
+    },
+    {
+      "id": "kiinsai-2026",
+      "university": "お茶の水女子大学",
+      "name": "第77回徽音祭",
+      "campus": "大塚キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://kiin-fes.com/",
+      "sourceUrl": "https://kiin-fes.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "7日は10:00〜17:30、8日は10:00〜17:00。"
+    },
+    {
+      "id": "karamatsusai-2026",
+      "university": "信州大学",
+      "name": "落葉松祭",
+      "campus": "伊那キャンパス",
+      "prefecture": "長野県",
+      "region": "中部",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-07",
+      "dates": [
+        "2026-11-07"
+      ],
+      "officialUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "車での来場は当日の係員の案内に従ってください。"
+    },
+    {
+      "id": "shizudaisai-hamamatsu-2026",
+      "university": "静岡大学",
+      "name": "第27回静大祭 in 浜松",
+      "campus": "浜松キャンパス",
+      "prefecture": "静岡県",
+      "region": "中部",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://hama-shizudaisai.com/",
+      "sourceUrl": "https://hama-shizudaisai.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "9:00〜19:00。駐車場なし。"
+    },
+    {
+      "id": "dokkyo-yuhisai-2026",
+      "university": "獨協大学",
+      "name": "第62回雄飛祭",
+      "campus": "草加キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.dokkyoyuhifes.com/",
+      "sourceUrl": "https://www.dokkyoyuhifes.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "okapu-kendaisai-2026",
+      "university": "岡山県立大学",
+      "name": "第34回県大祭",
+      "campus": "大学構内（総社市）",
+      "prefecture": "岡山県",
+      "region": "中国",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.oka-pu.ac.jp/life/page-754/",
+      "sourceUrl": "https://www.oka-pu.ac.jp/life/page-754/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜19:00。"
+    },
+    {
+      "id": "kagoshima-sakuragaoka-2026",
+      "university": "鹿児島大学",
+      "name": "第44回桜ヶ丘祭",
+      "campus": "桜ヶ丘キャンパス",
+      "prefecture": "鹿児島県",
+      "region": "九州・沖縄",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.kagoshima-u.ac.jp/education/post-407.html",
+      "sourceUrl": "https://www.kagoshima-u.ac.jp/education/post-407.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "模擬店は17:00まで。構内は禁煙・禁酒。"
+    },
+    {
+      "id": "kanazawa-kindaisai-2026",
+      "university": "金沢大学",
+      "name": "金大祭",
+      "campus": "角間キャンパス",
+      "prefecture": "石川県",
+      "region": "中部",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.kanazawa-u.ac.jp/social-engagement/use/festival/",
+      "sourceUrl": "https://www.kanazawa-u.ac.jp/wp/wp-content/uploads/2025/10/ac2026_jp.pdf",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "2026年度学年暦の日程を採用。11月6日の設営・9日の撤収は含めていません。個別案内ページには前年度情報が残る場合があります。"
+    },
+    {
+      "id": "ncu-shidaisai-2026",
+      "university": "名古屋市立大学",
+      "name": "市大祭",
+      "campus": "滝子（山の畑）キャンパス",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.nagoya-cu.ac.jp/education/campus-life/festival/",
+      "sourceUrl": "https://www.nagoya-cu.ac.jp/education/campus-life/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "waseda-rikoten-2026",
+      "university": "早稲田大学",
+      "name": "第73回理工展",
+      "campus": "西早稲田キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "officialUrl": "https://www.rikoten.com/",
+      "sourceUrl": "https://www.rikoten.com/",
+      "sourceType": "実行委員会公式",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kobe-rokkosai-2026",
+      "university": "神戸大学",
+      "name": "六甲祭2026",
+      "campus": "六甲台第1キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://www.rokkosai-kobe-univ.site/",
+      "sourceUrl": "https://www.kobe-u.ac.jp/ja/campus-life/general/calendar/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "大学公式キャンパスカレンダーで予定日として発表。"
+    },
+    {
+      "id": "kwansei-shingetsusai-uegahara-2026",
+      "university": "関西学院大学",
+      "name": "新月祭2026（西宮上ケ原）",
+      "campus": "西宮上ケ原キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "startDate": "2026-11-07",
+      "endDate": "2026-11-08",
+      "dates": [
+        "2026-11-07",
+        "2026-11-08"
+      ],
+      "officialUrl": "https://x.com/shingetsusai",
+      "sourceUrl": "https://x.com/shingetsusai/with_replies",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "実行委員会公式Xの2026年開催案内で日程を確認。"
+    },
+    {
+      "id": "kagoshima-kadaisai-2026",
+      "university": "鹿児島大学",
+      "name": "第65回鹿大祭",
+      "campus": "郡元キャンパス",
+      "prefecture": "鹿児島県",
+      "region": "九州・沖縄",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://www.kagoshima-u.ac.jp/education/post-407.html",
+      "sourceUrl": "https://www.kagoshima-u.ac.jp/education/post-407.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "大学公式の令和8年度開催案内を採用。構内は禁煙・禁酒。"
+    },
+    {
+      "id": "tuat-nokosai-2026",
+      "university": "東京農工大学",
+      "name": "第68回農工祭",
+      "campus": "府中キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-13",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-13",
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/digital_pamphlet/2027_TUAT_GUIDE_HP.pdf",
+      "sourceUrl": "https://www.tuat.ac.jp/documents/tuat/admission/nyushi_gakubu/digital_pamphlet/2027_TUAT_GUIDE_HP.pdf",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "大学公式「大学案内2027」掲載の「学園祭2026」で日程確認。"
+    },
+    {
+      "id": "ehime-fes-2026",
+      "university": "愛媛大学",
+      "name": "第76回愛媛大学学生祭",
+      "campus": "城北キャンパス",
+      "prefecture": "愛媛県",
+      "region": "四国",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://ehime-u-gakuseisai.jimdofree.com/",
+      "sourceUrl": "https://ehime-u-gakuseisai.jimdofree.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "公共交通機関をご利用ください。"
+    },
+    {
+      "id": "mahorobasai-2026",
+      "university": "信州大学",
+      "name": "まほろば祭",
+      "campus": "長野（教育）キャンパス",
+      "prefecture": "長野県",
+      "region": "中部",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-14",
+      "dates": [
+        "2026-11-14"
+      ],
+      "officialUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceUrl": "https://www.shinshu-u.ac.jp/campus_life/studentsupport/news/2026/09/226642.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "来場者用駐車場なし。公共交通機関をご利用ください。"
+    },
+    {
+      "id": "gunma-aramakisai-2026",
+      "university": "群馬大学",
+      "name": "第73回荒牧祭",
+      "campus": "荒牧キャンパス",
+      "prefecture": "群馬県",
+      "region": "関東",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://www.gunma-u.ac.jp/studentlife/stu007/g2033",
+      "sourceUrl": "https://www.gunma-u.ac.jp/studentlife/stu007/g2033",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "miyazaki-kiyokasai-kibana-2026",
+      "university": "宮崎大学",
+      "name": "第22回清花祭（木花）",
+      "campus": "木花キャンパス",
+      "prefecture": "宮崎県",
+      "region": "九州・沖縄",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://kiyokasai.info/",
+      "sourceUrl": "https://www.miyazaki-u.ac.jp/newsrelease/topics-info/8-10.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://kiyokasai.info/"
+      ]
+    },
+    {
+      "id": "miyazaki-kiyokasai-kiyotake-2026",
+      "university": "宮崎大学",
+      "name": "第22回清花祭（清武）",
+      "campus": "清武キャンパス",
+      "prefecture": "宮崎県",
+      "region": "九州・沖縄",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://www.miyazaki-u.ac.jp/newsrelease/topics-info/8-10.html",
+      "sourceUrl": "https://www.miyazaki-u.ac.jp/newsrelease/topics-info/8-10.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "医学部キャンパスの大学祭。医学展・イベント・模擬店は一般参加可。"
+    },
+    {
+      "id": "nitech-koudaisai-2026",
+      "university": "名古屋工業大学",
+      "name": "第64回工大祭",
+      "campus": "御器所キャンパス",
+      "prefecture": "愛知県",
+      "region": "中部",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://koudaisai.com/about/",
+      "sourceUrl": "https://koudaisai.com/about/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "kwansei-shingetsusai-seiwa-2026",
+      "university": "関西学院大学",
+      "name": "新月祭2026（西宮聖和）",
+      "campus": "西宮聖和キャンパス",
+      "prefecture": "兵庫県",
+      "region": "近畿",
+      "startDate": "2026-11-14",
+      "endDate": "2026-11-15",
+      "dates": [
+        "2026-11-14",
+        "2026-11-15"
+      ],
+      "officialUrl": "https://x.com/shingetsusai",
+      "sourceUrl": "https://x.com/shingetsusai/with_replies",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "実行委員会公式Xの2026年開催案内で日程を確認。"
+    },
+    {
+      "id": "tufs-gaigosai-2026",
+      "university": "東京外国語大学",
+      "name": "第104回外語祭",
+      "campus": "府中キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-19",
+      "endDate": "2026-11-23",
+      "dates": [
+        "2026-11-19",
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ],
+      "officialUrl": "https://gaigosai.com/",
+      "sourceUrl": "https://www.tufs.ac.jp/event/2026/261119-23gaigosai.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜18:00。事前予約不要。準備・片付け日は含めていません。"
+    },
+    {
+      "id": "kyoto-nf-2026",
+      "university": "京都大学",
+      "name": "第68回京都大学11月祭",
+      "campus": "吉田キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-23",
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ],
+      "officialUrl": "https://nf.la/about-nf",
+      "sourceUrl": "https://nf.la/about-nf",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "一般企画は10:00〜18:00。最終日の一部企画は20:00まで。"
+    },
+    {
+      "id": "mitasai-2026",
+      "university": "慶應義塾大学",
+      "name": "三田祭",
+      "campus": "三田キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-23",
+      "dates": [
+        "2026-11-20",
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ],
+      "officialUrl": "https://www.keio.ac.jp/ja/student-life/festival/",
+      "sourceUrl": "https://www.keio.ac.jp/ja/student-life/festival/",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "大学公式の2026年日程を採用。学園祭個別サイトに前年度情報が残る場合があります。"
+    },
+    {
+      "id": "tus-katsushika-2026",
+      "university": "東京理科大学",
+      "name": "第14回葛飾地区理大祭",
+      "campus": "葛飾キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-21",
+      "dates": [
+        "2026-11-20",
+        "2026-11-21"
+      ],
+      "officialUrl": "https://katsufes.com/2026/",
+      "sourceUrl": "https://katsufes.com/2026/announcement/info/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "後夜祭は東京理科大学の学生のみ参加可能です。"
+    },
+    {
+      "id": "tus-kagurazaka-2026",
+      "university": "東京理科大学",
+      "name": "第78回神楽坂地区理大祭",
+      "campus": "神楽坂キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-21",
+      "dates": [
+        "2026-11-20",
+        "2026-11-21"
+      ],
+      "officialUrl": "https://ridaisai.com/",
+      "sourceUrl": "https://ridaisai.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "tus-noda-2026",
+      "university": "東京理科大学",
+      "name": "第78回野田地区理大祭",
+      "campus": "野田キャンパス",
+      "prefecture": "千葉県",
+      "region": "関東",
+      "startDate": "2026-11-20",
+      "endDate": "2026-11-21",
+      "dates": [
+        "2026-11-20",
+        "2026-11-21"
+      ],
+      "officialUrl": "https://nodaridaisai.com/2026/",
+      "sourceUrl": "https://nodaridaisai.com/2026/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "ikkyosai-2026",
+      "university": "一橋大学",
+      "name": "一橋祭",
+      "campus": "国立キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-23",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ],
+      "officialUrl": "https://ikkyosai.com/committee/57/sponsor/",
+      "sourceUrl": "https://ikkyosai.com/committee/57/sponsor/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "",
+      "additionalSources": [
+        "https://www.hit-u.ac.jp/extramural/event/hcd2026.html"
+      ]
+    },
+    {
+      "id": "komabasai-2026",
+      "university": "東京大学",
+      "name": "第77回駒場祭",
+      "campus": "駒場Iキャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-23",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22",
+        "2026-11-23"
+      ],
+      "officialUrl": "https://www.komabasai.net/77/about/",
+      "sourceUrl": "https://www.komabasai.net/77/about/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "21・22日は9:00〜18:00、23日は9:00〜17:00。荒天時は一部企画の変更・中止あり。"
+    },
+    {
+      "id": "doshisha-womens-eve-2026",
+      "university": "同志社女子大学",
+      "name": "151st EVE",
+      "campus": "今出川キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-22",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22"
+      ],
+      "officialUrl": "https://www.dwc.doshisha.ac.jp/current/various_events/festival",
+      "sourceUrl": "https://www.dwc.doshisha.ac.jp/current/various_events/festival",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜16:00。11月20日は創立記念礼拝のみのため本祭日程から除外。来場予約不要。一部企画はチケット制。"
+    },
+    {
+      "id": "wakayama-wadaisai-2026",
+      "university": "和歌山大学",
+      "name": "第97回和大祭",
+      "campus": "栄谷キャンパス",
+      "prefecture": "和歌山県",
+      "region": "近畿",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-22",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22"
+      ],
+      "officialUrl": "https://www.wadaisaiunion.com/",
+      "sourceUrl": "https://www.wadaisaiunion.com/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": "10:00〜17:00。一部企画は9:30〜18:30。"
+    },
+    {
+      "id": "seikei-keyakisai-2026",
+      "university": "成蹊大学",
+      "name": "第65回欅祭",
+      "campus": "吉祥寺キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-22",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22"
+      ],
+      "officialUrl": "https://keyakifes.com/visitor/",
+      "sourceUrl": "https://keyakifes.com/visitor/",
+      "sourceType": "実行委員会公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "ycu-medical-festival-2026",
+      "university": "横浜市立大学",
+      "name": "メディカル・フェスティバル2026",
+      "campus": "福浦キャンパス",
+      "prefecture": "神奈川県",
+      "region": "関東",
+      "startDate": "2026-11-21",
+      "endDate": "2026-11-22",
+      "dates": [
+        "2026-11-21",
+        "2026-11-22"
+      ],
+      "officialUrl": "https://www.yokohama-cu.ac.jp/admissions/event/2026/20261122_medi-fes.html",
+      "sourceUrl": "https://www.yokohama-cu.ac.jp/admissions/event/2026/20261122_medi-fes.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "doshisha-eve-2026",
+      "university": "同志社大学",
+      "name": "第151回同志社EVE",
+      "campus": "今出川・室町キャンパス",
+      "prefecture": "京都府",
+      "region": "近畿",
+      "startDate": "2026-11-27",
+      "endDate": "2026-11-28",
+      "dates": [
+        "2026-11-27",
+        "2026-11-28"
+      ],
+      "officialUrl": "https://student-support.doshisha.ac.jp/s-support/student-life/eve.html",
+      "sourceUrl": "https://student-support.doshisha.ac.jp/s-support/student-life/eve.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "ステージ・ブース企画の本祭日を掲載。11月26日の前日祭は含めていません。"
+    },
+    {
+      "id": "mutsumesai-2026",
+      "university": "埼玉大学",
+      "name": "第77回むつめ祭",
+      "campus": "大久保キャンパス",
+      "prefecture": "埼玉県",
+      "region": "関東",
+      "startDate": "2026-11-28",
+      "endDate": "2026-11-30",
+      "dates": [
+        "2026-11-28",
+        "2026-11-29",
+        "2026-11-30"
+      ],
+      "officialUrl": "https://www.mutsume.com/",
+      "sourceUrl": "https://www.saitama-u.ac.jp/news_archives/homecoming_day_2026.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "大学公式の開催告知で日程確認。"
+    },
+    {
+      "id": "obirin-hyakuousai-2026",
+      "university": "桜美林大学",
+      "name": "百桜祭",
+      "campus": "新宿キャンパス",
+      "prefecture": "東京都",
+      "region": "関東",
+      "startDate": "2026-12-05",
+      "endDate": "2026-12-06",
+      "dates": [
+        "2026-12-05",
+        "2026-12-06"
+      ],
+      "officialUrl": "https://www.obirin.ac.jp/info/year_2026/u1ta3s000007tyky.html",
+      "sourceUrl": "https://www.obirin.ac.jp/info/year_2026/u1ta3s000007tyky.html",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": "5日は10:00〜18:00、6日は10:00〜19:00。"
+    },
+    {
+      "id": "ritsumeikan-oic-2026",
+      "university": "立命館大学",
+      "name": "立命館大学学園祭 OIC祭典",
+      "campus": "大阪いばらきキャンパス",
+      "prefecture": "大阪府",
+      "region": "近畿",
+      "startDate": "2026-12-06",
+      "endDate": "2026-12-06",
+      "dates": [
+        "2026-12-06"
+      ],
+      "officialUrl": "https://www.ritsumei.ac.jp/sports-culture/culture/topics/detail/?id=1003",
+      "sourceUrl": "https://www.ritsumei.ac.jp/sports-culture/culture/topics/detail/?id=1003",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    },
+    {
+      "id": "ritsumeikan-bkc-2026",
+      "university": "立命館大学",
+      "name": "立命館大学学園祭 BKC祭典",
+      "campus": "びわこ・くさつキャンパス",
+      "prefecture": "滋賀県",
+      "region": "近畿",
+      "startDate": "2026-12-13",
+      "endDate": "2026-12-13",
+      "dates": [
+        "2026-12-13"
+      ],
+      "officialUrl": "https://www.ritsumei.ac.jp/sports-culture/culture/topics/detail/?id=1003",
+      "sourceUrl": "https://www.ritsumei.ac.jp/sports-culture/culture/topics/detail/?id=1003",
+      "sourceType": "大学公式",
+      "checkedAt": "2026-10-11",
+      "notes": ""
+    }
+  ]
+}
