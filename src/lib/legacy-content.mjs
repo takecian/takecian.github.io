@@ -81,21 +81,45 @@ function translateShortcodes(body, file, issues) {
       return socialLink('https://www.youtube.com/watch?v=' + positional, 'YouTube');
     if (kind === 'instagram' && /^[\w-]+$/.test(positional))
       return socialLink('https://www.instagram.com/p/' + positional + '/', 'Instagram');
-    if ((kind === 'x' || kind === 'tweet') && /^\d+$/.test(params.id ?? '') && /^\w{1,30}$/.test(params.user ?? ''))
-      return socialLink(`https://x.com/${params.user}/status/${params.id}`, 'X');
+    if (kind === 'x' || kind === 'tweet') {
+      const id = params.id ?? positional;
+      const user = params.user;
+      if (/^[0-9]{1,20}$/.test(id) && (user === undefined || /^\w{1,30}$/.test(user))) {
+        return socialLink(user ? `https://x.com/${user}/status/${id}` : `https://x.com/i/web/status/${id}`, 'X');
+      }
+    }
     issues.push({ file, kind });
     return raw;
   });
 }
+export function xPostId(href) {
+  if (typeof href !== 'string') return undefined;
+  try {
+    const url = new URL(href, 'https://takecian.github.io');
+    if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password || url.port ||
+        !/^(?:(?:www|mobile)\.)?(?:x|twitter)\.com$/.test(url.hostname)) return undefined;
+    return url.pathname.match(/^\/(?:[A-Za-z0-9_]{1,30}\/status(?:es)?|i\/web\/status)\/([0-9]{1,20})(?:\/(?:photo|video)\/[1-9][0-9]*)?\/?$/)?.[1];
+  } catch {
+    return undefined;
+  }
+}
+
 export function renderEntry(entry, issues = []) {
   const replaced = translateShortcodes(entry.body, entry.file, issues);
   return sanitizeHtml(entry.isMarkdown ? markdown.render(replaced) : replaced, {
     allowedTags: [...sanitizeHtml.defaults.allowedTags,'img','figure','figcaption','hr','s','del','details','summary','time','picture','source','kbd','mark','sup','sub'],
     allowedAttributes: {
       '*': ['class','id','title'],
-      a: ['href','name'], img: ['src','srcset','alt','width','height','loading','decoding'],
+      a: ['href','name','data-x-post-id'], img: ['src','srcset','alt','width','height','loading','decoding'],
       source: ['srcset','media','type'], time: ['datetime'], ol: ['start'],
       td: ['colspan','rowspan'], th: ['colspan','rowspan','scope'],
+    },
+    transformTags: {
+      a: (tagName, { ['data-x-post-id']: _ignored, ...attribs }) => {
+        const id = xPostId(attribs.href);
+        if (id) attribs['data-x-post-id'] = id;
+        return { tagName, attribs };
+      },
     },
     allowedSchemes: ['http','https','mailto','tel'],
   });

@@ -1,0 +1,94 @@
+<script>
+  type XWidgets = {
+    createTweet: (id: string, target: HTMLElement, options: Record<string, unknown>) =>
+      Promise<HTMLElement | undefined>;
+  };
+  type XApi = { widgets?: XWidgets; ready?: (callback: () => void) => void };
+  const browser = window as Window & { twttr?: XApi };
+
+  function loadWidgets(): Promise<XWidgets | undefined> {
+    if (browser.twttr?.widgets) return Promise.resolve(browser.twttr.widgets);
+    return new Promise((resolve) => {
+      const finish = () => resolve(browser.twttr?.widgets);
+      const script = document.createElement('script');
+      script.src = 'https://platform.x.com/widgets.js';
+      script.async = true;
+      const timeout = window.setTimeout(finish, 8000);
+      const complete = () => {
+        window.clearTimeout(timeout);
+        finish();
+      };
+      script.addEventListener('load', () => {
+        if (browser.twttr?.widgets) complete();
+        else if (browser.twttr?.ready) browser.twttr.ready(complete);
+        else complete();
+      }, { once: true });
+      script.addEventListener('error', complete, { once: true });
+      document.head.append(script);
+    });
+  }
+
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.article-body a[data-x-post-id]'));
+  let widgets: Promise<XWidgets | undefined> | undefined;
+  const pending = new Map<HTMLElement, HTMLAnchorElement>();
+  const lastCard = new Map<Element, HTMLElement>();
+
+  async function render(card: HTMLElement) {
+    const link = pending.get(card);
+    const id = link?.dataset.xPostId;
+    if (!link || !id) return;
+    pending.delete(card);
+    const api = await (widgets ??= loadWidgets());
+    if (!api) {
+      card.remove();
+      return;
+    }
+    try {
+      const theme = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      const embed = await api.createTweet(id, card, { dnt: true, conversation: 'none', theme, lang: 'ja' });
+      if (!embed) card.remove();
+      // Keep the original link, including the labels of inline links. It also works
+      // without JavaScript and when the provider or individual post is unavailable.
+    } catch {
+      card.remove();
+    }
+  }
+
+  for (const link of links) {
+    const block = link.closest('p, li, blockquote, figcaption, table, h1, h2, h3, h4, h5, h6') ??
+      link.closest('.article-body');
+    if (!block) continue;
+    const card = document.createElement('div');
+    card.className = 'x-post-card';
+    // Never insert a block inside a text paragraph, table row/cell, or figure caption.
+    const figure = block.closest('figure');
+    const table = block.closest('table');
+    const anchor = figure ?? table ?? block;
+    const previous = lastCard.get(anchor);
+    if (previous) previous.after(card);
+    else if (anchor.classList.contains('article-body') || anchor.tagName === 'LI') anchor.append(card);
+    else anchor.after(card);
+    lastCard.set(anchor, card);
+    pending.set(card, link);
+  }
+
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((observed) => {
+      for (const { target, isIntersecting } of observed) {
+        if (!isIntersecting) continue;
+        observer.unobserve(target);
+        void render(target as HTMLElement);
+      }
+    }, { rootMargin: '350px 0px' });
+    for (const card of pending.keys()) observer.observe(card);
+  } else {
+    for (const card of pending.keys()) void render(card);
+  }
+</script>
+
+<style is:global>
+  .x-post-card {
+    max-inline-size: 100%;
+    min-block-size: 1px;
+  }
+</style>

@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { publishedBaseline, isRelease } from '../src/lib/pages-release.mjs';
-import { allEntries, entries, renderEntry, routeFile } from '../src/lib/legacy-content.mjs';
+import { allEntries, entries, renderEntry, routeFile, xPostId } from '../src/lib/legacy-content.mjs';
 
 const read = (relative) => fs.readFileSync('dist/'+relative,'utf8');
 const responses = (paths) => paths.filter((path) => !fs.existsSync('dist/'+path));
@@ -89,4 +89,37 @@ test('XML parser accepts both RSS documents and the sitemap', () => {
   execFileSync('python3',['-c',
     'from xml.etree import ElementTree as ET; import sys; [ET.parse(path) for path in sys.argv[1:]]',
     'dist/index.xml','dist/posts/index.xml','dist/sitemap.xml']);
+});
+
+test('X post links work in prose, bare Markdown, HTML, and Hugo shortcodes', () => {
+  const source = { file: 'posts/embed.md', isMarkdown: true };
+  const body = [
+    'See [this post](https://x.com/example/status/123?s=20) and <https://twitter.com/example/status/456>.',
+    'https://x.com/i/web/status/789',
+    '<a href="https://mobile.twitter.com/example/status/901/photo/1">Original label</a>',
+    '{{< tweet user="example" id="234" >}}',
+    '{{< x 567 >}}',
+    '[Profile](https://x.com/example) [Lookalike](https://x.com.example.org/example/status/999)',
+    '<a href="https://example.org" data-x-post-id="000">Not an embed</a>',
+    '    https://x.com/example/status/890',
+  ].join('\n\n');
+  const html = renderEntry({ ...source, body });
+  assert.deepEqual([...html.matchAll(/data-x-post-id="(\d+)"/g)].map((match) => match[1]),
+    ['123','456','789','901','234','567']);
+  assert.match(html, /href="https:\/\/x\.com\/example\/status\/123\?s=20"[^>]*>this post<\/a>/);
+  assert.match(html, />Original label<\/a>/);
+  assert.doesNotMatch(html, /<script|<iframe/);
+  assert.equal(xPostId('https://x.com/example/status/123/video/2#fragment'), '123');
+  assert.equal(xPostId('https://x.com@example.org/example/status/123'), undefined);
+  assert.equal(xPostId('https://x.com:123/example/status/123'), undefined);
+  assert.equal(xPostId('https://x.com/intent/post?text=123'), undefined);
+});
+
+test('generated articles mark every existing X post and only their pages load the embed component', () => {
+  const embedPage = read('posts/2020-09-12_diary/index.html');
+  for (const id of ['1299268513220100096', '1302476289127796736'])
+    assert.match(embedPage, new RegExp('data-x-post-id="' + id + '"'));
+  assert.match(embedPage, /<script type="module"/);
+  assert.doesNotMatch(read('index.html'), /data-x-post-id|XPostEmbeds/);
+  assert.doesNotMatch(read('index.xml'), /platform\.x\.com\/widgets\.js|<iframe/);
 });

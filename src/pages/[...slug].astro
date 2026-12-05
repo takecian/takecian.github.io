@@ -1,5 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
+import XPostEmbeds from '../components/XPostEmbeds.astro';
 import EntryList from '../components/EntryList.astro';
 import { entries, sectionEntries, sections, renderEntry, formatDate } from '../lib/legacy-content.mjs';
 export function getStaticPaths() {
@@ -8,11 +9,12 @@ export function getStaticPaths() {
 }
 const { entry, group } = Astro.props;
 const title = entry?.title || group.title;
+const body = entry ? renderEntry(entry) : '';
 const date = entry && formatDate(entry.date);
 const kind = entry ? (sections[entry.section] ?? 'ページ') : group.title;
 ---
 <Shell title={title} kind={kind}>
-  {entry ? <article class="prose"><header class="article-header"><p class="kicker"><a href={'/'+entry.section+'/'}>{kind}</a></p><h1>{title}</h1>{date && <time datetime={date}>{date}</time>}</header><div set:html={renderEntry(entry)} /></article>
+  {entry ? <article class="prose"><header class="article-header"><p class="kicker"><a href={'/'+entry.section+'/'}>{kind}</a></p><h1>{title}</h1>{date && <time datetime={date}>{date}</time>}</header><div class="article-body" set:html={body} />{body.includes(' data-x-post-id="') && <XPostEmbeds />}</article>
    : <section><header class="article-header"><p class="kicker">Archive</p><h1>{title}</h1></header><EntryList items={entries.filter((item)=>item.section===group.slug)} /></section>}
 </Shell>
 <style>
