@@ -161,3 +161,25 @@ test('Hatena counts use the canonical URL and appear once at the bottom of each 
     assert.doesNotMatch(read(file), /b\.hatena\.ne\.jp\/entry\/image\//);
   }
 });
+
+test('the ramen notebook preserves the 9 shops, 10 photos and station labels on the existing URL', () => {
+  const html = read('note/ramen/index.html');
+  assert.match(html,/rel="canonical" href="https:\/\/takecian\.github\.io\/note\/ramen\//);
+  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 9);
+  assert.equal([...html.matchAll(/#六本木駅/g)].length, 6);
+  assert.equal([...html.matchAll(/#赤坂駅/g)].length, 2);
+  assert.equal([...html.matchAll(/#大門駅/g)].length, 1);
+  assert.match(html,/一三五 醤油/);
+  assert.match(html,/一三五 味噌/);
+  const photos = [...html.matchAll(/src="(\/images\/ramen\/thumbs\/[^"]+)"/g)];
+  assert.equal(photos.length, 10);
+  for (const [, path] of photos) {
+    const photo = fs.readFileSync('dist' + decodeURIComponent(path));
+    assert(photo.length < 60000);
+    assert(!photo.includes(Buffer.from('Exif\0\0')));
+  }
+  assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 2);
+  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 6);
+  assert.equal([...html.matchAll(/食べログで見る/g)].length, 3);
+  assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
+});

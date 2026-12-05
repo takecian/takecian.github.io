@@ -1,0 +1,69 @@
+---
+const { notebook } = Astro.props;
+---
+<section class="ramen-notebook" aria-label="訪れたラーメン店">
+  <p class="ramen-intro">{notebook.intro}<span>{notebook.shops.length}軒</span></p>
+  <ol class="ramen-grid">
+    {notebook.shops.map((shop) => (
+      <li class="ramen-card">
+        <h2>{shop.name}{shop.station && <span class="station"><span aria-hidden="true"> - </span>#{shop.station}</span>}</h2>
+        <div class="ramen-photos">
+          {shop.photos.map((photo) => (
+            <figure>
+              <img src={photo.src} alt={photo.alt} width="640" height="480" loading="lazy" decoding="async" />
+              {photo.caption && <figcaption>{photo.caption}</figcaption>}
+            </figure>
+          ))}
+        </div>
+        {shop.address && <p class="address">{shop.address}</p>}
+        <div class="ramen-links">
+          {shop.maps
+            ? <a href={shop.maps}>Google マップで見る <span aria-hidden="true">↗</span></a>
+            : shop.tabelog && <a href={shop.tabelog}>食べログで見る <span aria-hidden="true">↗</span></a>}
+        </div>
+        {shop.embed && (
+          <details class="ramen-map">
+            <summary>地図を表示</summary>
+            <template>
+              <iframe src={shop.embed} title={shop.name + 'のGoogle マップ'} loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </template>
+            <noscript><p>上の「Google マップで見る」から地図を開けます。</p></noscript>
+          </details>
+        )}
+      </li>
+    ))}
+  </ol>
+</section>
+
+<script>
+  for (const map of document.querySelectorAll<HTMLDetailsElement>('.ramen-map')) {
+    const mount = () => {
+      if (!map.open || map.querySelector('iframe')) return;
+      const template = map.querySelector('template');
+      if (template) map.append(template.content.cloneNode(true));
+    };
+    map.addEventListener('toggle', mount);
+    mount();
+  }
+</script>
+
+<style>
+  .ramen-intro { display: flex; gap: .9rem; flex-wrap: wrap; align-items: center; color: var(--sub); margin-block: 0 1.3rem; }
+  .ramen-intro span { background: var(--wash); color: var(--green); border-radius: 2rem; padding: .12rem .68rem; font-size: .8rem; }
+  .ramen-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; align-items: start; }
+  .ramen-card { min-inline-size: 0; border: 1px solid var(--line); background: var(--white); border-radius: .85rem; padding: 1rem; }
+  .ramen-card h2 { font-size: 1.06rem; line-height: 1.5; margin: 0 0 .8rem; }
+  .station { white-space: nowrap; color: var(--green); font-weight: 600; font-size: .83rem; }
+  .ramen-photos { display: flex; flex-wrap: wrap; gap: .5rem; }
+  .ramen-photos figure { margin: 0; min-inline-size: 0; flex: 0 1 13rem; }
+  .ramen-photos:has(figure + figure) figure { flex: 0 1 calc((100% - .5rem) / 2); max-inline-size: 9.5rem; }
+  .ramen-photos img { display: block; border-radius: .45rem; inline-size: 100%; block-size: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+  figcaption, .address { color: var(--sub); font-size: .82rem; }
+  figcaption { margin-block-start: .3rem; }
+  .address { margin: .7rem 0 0; }
+  .ramen-links { margin-block-start: .3rem; font-size: .86rem; }
+  .ramen-links a { display: inline-block; padding-block: .24rem; }
+  .ramen-map { border-block-start: 1px solid var(--line); margin-block-start: .5rem; padding-block-start: .32rem; font-size: .86rem; }
+  .ramen-map summary { cursor: pointer; color: var(--green); padding-block: .28rem; }
+  .ramen-map :global(iframe) { display: block; inline-size: 100%; block-size: 224px; border: 0; border-radius: .45rem; margin-block-start: .35rem; }
+</style>
