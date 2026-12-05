@@ -1,0 +1,31 @@
+---
+interface Props { canonical: URL }
+const { canonical } = Astro.props;
+const url = canonical.href;
+const entry = 'https://b.hatena.ne.jp/entry/' + url;
+const count = 'https://b.hatena.ne.jp/entry/image/' + url;
+---
+<footer class="hatena-bookmarks">
+  <a href={entry}>
+    <span>はてなブックマーク</span>
+    <img src={count} alt="ブックマーク件数" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  </a>
+</footer>
+<style>
+  .hatena-bookmarks {
+    border-block-start: 1px solid var(--line);
+    margin-block-start: 2rem;
+    padding-block-start: 1rem;
+    font-size: .9rem;
+  }
+  a {
+    display: inline-flex;
+    min-block-size: 24px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: .5rem;
+  }
+  img {
+    max-inline-size: 100%;
+  }
+</style>

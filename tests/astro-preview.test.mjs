@@ -146,3 +146,18 @@ test('WordPress video URLs and Hugo shortcodes become playable without changing 
   assert.match(read('posts/2019-12-17_diary/index.html'), /data-youtube-id="xpaz7nrNmXA"/);
   assert.match(read('posts/2018-12-30_diary/index.html'), /href="https:\/\/youtu.be\/XJreRR0cC3E" data-youtube-id="XJreRR0cC3E"/);
 });
+
+test('Hatena counts use the canonical URL and appear once at the bottom of each post only', () => {
+  const allPosts = entries.filter((entry) => entry.section === 'posts');
+  for (const post of allPosts) {
+    const html = read(routeFile(post.url));
+    const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
+    assert.equal(canonical, new URL(post.url, 'https://takecian.github.io').href);
+    assert.equal(html.split('https://b.hatena.ne.jp/entry/image/' + canonical).length, 2);
+    assert(html.includes('href="https://b.hatena.ne.jp/entry/' + canonical + '"'));
+    assert.match(html, /<footer class="hatena-bookmarks"[^>]*>.*?<\/footer><\/article>/s);
+  }
+  for (const file of ['index.html','posts/index.html','posts/page/2/index.html','work/cospa_privacypolicy/index.html']) {
+    assert.doesNotMatch(read(file), /b\.hatena\.ne\.jp\/entry\/image\//);
+  }
+});
