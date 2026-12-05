@@ -1,0 +1,10 @@
+public/
+
+.DS_Store
+
+.hugo_build.lock
+
+node_modules/
+dist/
+.astro/
+.astro-assets/

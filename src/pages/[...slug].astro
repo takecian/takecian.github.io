@@ -1,0 +1,20 @@
+---
+import Shell from '../layouts/Shell.astro';
+import EntryList from '../components/EntryList.astro';
+import { entries, sectionEntries, sections, renderEntry, formatDate } from '../lib/legacy-content.mjs';
+export function getStaticPaths() {
+  return [...entries.map((entry)=>({params:{slug:entry.slug},props:{entry, group:null}})),
+    ...sectionEntries.filter(([key]) => key !== 'posts').map(([slug,title])=>({params:{slug},props:{entry:null,group:{slug,title}}}))];
+}
+const { entry, group } = Astro.props;
+const title = entry?.title || group.title;
+const date = entry && formatDate(entry.date);
+const kind = entry ? (sections[entry.section] ?? 'ページ') : group.title;
+---
+<Shell title={title} kind={kind}>
+  {entry ? <article class="prose"><header class="article-header"><p class="kicker"><a href={'/'+entry.section+'/'}>{kind}</a></p><h1>{title}</h1>{date && <time datetime={date}>{date}</time>}</header><div set:html={renderEntry(entry)} /></article>
+   : <section><header class="article-header"><p class="kicker">Archive</p><h1>{title}</h1></header><EntryList items={entries.filter((item)=>item.section===group.slug)} /></section>}
+</Shell>
+<style>
+.article-header{margin:3rem 0 2rem}.article-header h1{font-size:clamp(2rem,5vw,3.5rem);margin:.35rem 0}.article-header time{color:var(--sub);font-variant-numeric:tabular-nums}
+</style>
