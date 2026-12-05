@@ -28,7 +28,7 @@
     });
   }
 
-  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.article-body a[data-x-post-id]'));
+  const links = Array.from(document.querySelectorAll<HTMLAnchorElement>('.article-body a[data-x-post-id], .article-body a[data-youtube-id]'));
   let widgets: Promise<XWidgets | undefined> | undefined;
   const pending = new Map<HTMLElement, HTMLAnchorElement>();
   const lastCard = new Map<Element, HTMLElement>();
@@ -59,7 +59,7 @@
       link.closest('.article-body');
     if (!block) continue;
     const card = document.createElement('div');
-    card.className = 'x-post-card';
+    card.className = link.dataset.youtubeId ? 'youtube-card' : 'x-post-card';
     // Never insert a block inside a text paragraph, table row/cell, or figure caption.
     const figure = block.closest('figure');
     const table = block.closest('table');
@@ -69,7 +69,18 @@
     else if (anchor.classList.contains('article-body') || anchor.tagName === 'LI') anchor.append(card);
     else anchor.after(card);
     lastCard.set(anchor, card);
-    pending.set(card, link);
+    if (link.dataset.youtubeId) {
+      const frame = document.createElement('iframe');
+      const player = new URL('/embed/' + link.dataset.youtubeId, 'https://www.youtube-nocookie.com');
+      if (link.dataset.youtubeStart) player.searchParams.set('start', link.dataset.youtubeStart);
+      frame.title = 'YouTube 動画プレーヤー';
+      frame.loading = 'lazy';
+      frame.referrerPolicy = 'strict-origin-when-cross-origin';
+      frame.allow = 'encrypted-media; picture-in-picture; fullscreen';
+      frame.allowFullscreen = true;
+      frame.src = player.href;
+      card.append(frame);
+    } else pending.set(card, link);
   }
 
   if ('IntersectionObserver' in window) {
@@ -87,6 +98,18 @@
 </script>
 
 <style is:global>
+  .youtube-card {
+    inline-size: 100%;
+    max-inline-size: 720px;
+    margin-block: 1rem;
+  }
+  .youtube-card iframe {
+    display: block;
+    inline-size: 100%;
+    min-block-size: 200px;
+    aspect-ratio: 16 / 9;
+    border: 0;
+  }
   .x-post-card {
     max-inline-size: 100%;
     min-block-size: 1px;

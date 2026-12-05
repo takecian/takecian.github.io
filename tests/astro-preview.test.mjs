@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { execFileSync } from 'node:child_process';
 import { publishedBaseline, isRelease } from '../src/lib/pages-release.mjs';
-import { allEntries, entries, renderEntry, routeFile, xPostId } from '../src/lib/legacy-content.mjs';
+import { allEntries, entries, renderEntry, routeFile, xPostId, youtubeVideo } from '../src/lib/legacy-content.mjs';
 
 const read = (relative) => fs.readFileSync('dist/'+relative,'utf8');
 const responses = (paths) => paths.filter((path) => !fs.existsSync('dist/'+path));
@@ -120,6 +120,29 @@ test('generated articles mark every existing X post and only their pages load th
   for (const id of ['1299268513220100096', '1302476289127796736'])
     assert.match(embedPage, new RegExp('data-x-post-id="' + id + '"'));
   assert.match(embedPage, /<script type="module"/);
-  assert.doesNotMatch(read('index.html'), /data-x-post-id|XPostEmbeds/);
+  assert.doesNotMatch(read('index.html'), /data-x-post-id|ArticleEmbeds/);
   assert.doesNotMatch(read('index.xml'), /platform\.x\.com\/widgets\.js|<iframe/);
+});
+
+test('YouTube links keep video IDs and timestamps across URL forms', () => {
+  const id = 'XJreRR0cC3E';
+  for (const href of [
+    `https://youtu.be/${id}?t=38`,
+    `https://m.youtube.com/watch?v=${id}#t=38`,
+    `https://www.youtube.com/shorts/${id}?t=38s`,
+    `https://www.youtube.com/live/${id}?start=38`,
+    `https://www.youtube-nocookie.com/embed/${id}?start=38`,
+  ]) assert.deepEqual(youtubeVideo(href), { id, start: 38 });
+  assert.equal(youtubeVideo('https://youtube.com/channel/UC_example'), undefined);
+  assert.equal(youtubeVideo('https://youtube.com.example/watch?v=' + id), undefined);
+  assert.equal(youtubeVideo('https://youtube.com/watch?v=invalid'), undefined);
+});
+
+test('WordPress video URLs and Hugo shortcodes become playable without changing source files', () => {
+  const old = read('posts/2013-11-30-post-119/index.html');
+  assert.match(old, /data-youtube-id="Oc8Wk7HYn0E" data-youtube-start="12214"/);
+  assert.match(old, /data-youtube-id="xqGL1ZLk3n8" data-youtube-start="38"/);
+  assert.match(read('posts/2014-02-12-masuidrive-pakue/index.html'), /data-youtube-id="XQB3H6I8t_4"/);
+  assert.match(read('posts/2019-12-17_diary/index.html'), /data-youtube-id="xpaz7nrNmXA"/);
+  assert.match(read('posts/2018-12-30_diary/index.html'), /href="https:\/\/youtu.be\/XJreRR0cC3E" data-youtube-id="XJreRR0cC3E"/);
 });

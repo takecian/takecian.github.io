@@ -104,20 +104,56 @@ export function xPostId(href) {
   }
 }
 
+export function youtubeVideo(href) {
+  if (typeof href !== 'string') return undefined;
+  try {
+    const url = new URL(href, 'https://takecian.github.io');
+    if (!['http:', 'https:'].includes(url.protocol) || url.username || url.password || url.port) return undefined;
+    const path = url.pathname;
+    let id;
+    if (/^(?:www\.)?youtu\.be$/.test(url.hostname)) id = path.match(/^\/([^/]+)\/?$/)?.[1];
+    else if (/^(?:(?:www|m|music)\.)?youtube\.com$|^(?:www\.)?youtube-nocookie\.com$/.test(url.hostname)) {
+      id = path === '/watch' ? url.searchParams.get('v') :
+        path.match(/^\/(?:shorts|live|embed|v)\/([^/]+)\/?$/)?.[1];
+    }
+    if (!/^[\w-]{11}$/.test(id ?? '')) return undefined;
+    const time = url.searchParams.get('start') ?? url.searchParams.get('t') ??
+      new URLSearchParams(url.hash.slice(1)).get('t') ?? '';
+    const units = time.match(/^(?:(\d{1,6})h)?(?:(\d{1,6})m)?(?:(\d{1,6})s)?$/i);
+    const start = /^\d{1,9}$/.test(time) ? Number(time) :
+      units ? Number(units[1] ?? 0) * 3600 + Number(units[2] ?? 0) * 60 + Number(units[3] ?? 0) : 0;
+    return { id, start };
+  } catch {
+    return undefined;
+  }
+}
+
 export function renderEntry(entry, issues = []) {
   const replaced = translateShortcodes(entry.body, entry.file, issues);
-  return sanitizeHtml(entry.isMarkdown ? markdown.render(replaced) : replaced, {
+  // WordPress exports include plain video URLs in their own HTML paragraphs.
+  const html = entry.isMarkdown ? markdown.render(replaced) :
+    replaced.replace(/(<p\b[^>]*>|<br\s*\/?>)(\s*)(https?:\/\/[^\s<>"']+)(\s*)(?=<\/p>|<br\s*\/?>)/gi, (raw, tag, before, href, after) => {
+      const url = href.replace(/&amp;/gi, '&');
+      return youtubeVideo(url) ? `${tag}${before}<a href="${xml(url)}">${xml(url)}</a>${after}` : raw;
+    });
+  return sanitizeHtml(html, {
     allowedTags: [...sanitizeHtml.defaults.allowedTags,'img','figure','figcaption','hr','s','del','details','summary','time','picture','source','kbd','mark','sup','sub'],
     allowedAttributes: {
       '*': ['class','id','title'],
-      a: ['href','name','data-x-post-id'], img: ['src','srcset','alt','width','height','loading','decoding'],
+      a: ['href','name','data-x-post-id','data-youtube-id','data-youtube-start'], img: ['src','srcset','alt','width','height','loading','decoding'],
       source: ['srcset','media','type'], time: ['datetime'], ol: ['start'],
       td: ['colspan','rowspan'], th: ['colspan','rowspan','scope'],
     },
     transformTags: {
-      a: (tagName, { ['data-x-post-id']: _ignored, ...attribs }) => {
+      a: (tagName, attribs) => {
+        for (const name of ['data-x-post-id', 'data-youtube-id', 'data-youtube-start']) delete attribs[name];
         const id = xPostId(attribs.href);
         if (id) attribs['data-x-post-id'] = id;
+        const video = youtubeVideo(attribs.href);
+        if (video) {
+          attribs['data-youtube-id'] = video.id;
+          if (video.start) attribs['data-youtube-start'] = String(video.start);
+        }
         return { tagName, attribs };
       },
     },
