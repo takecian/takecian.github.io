@@ -7,6 +7,14 @@ title: "ラーメン"
 
 ## 六本木周辺
 
+### 乃木坂 まる彦らーめん
+
+[食べログ](https://tabelog.com/tokyo/A1307/A130701/13256363/)
+
+#### うにつけ麺
+
+![乃木坂 まる彦らーめんのうにつけ麺。太麺にレモンと煮玉子、別の器にうにのつけ汁](/images/ramen/maruhiko-uni-tsukemen.jpeg)
+
 ### 一風堂 六本木店
 
 [食べログ](https://tabelog.com/tokyo/A1307/A130701/13005378/)
