@@ -208,5 +208,36 @@
     "address": "荏原3-3-20",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%AE%B6%20%E3%81%8C%E3%82%93%E3%81%8F%E3%82%8D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%8D%8F%E5%8E%9F3-3-20",
     "source": "https://www.setaga-ya.com/store/gankuro/"
+  },
+  "らーめん えにし": {
+    "station": "戸越銀座駅",
+    "address": "平塚2-18-8 2F",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E3%81%88%E3%81%AB%E3%81%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E5%B9%B3%E5%A1%9A2-18-8%202F",
+    "source": "https://tabelog.com/tokyo/A1317/A131712/13003424/"
+  },
+  "らー麺 家道": {
+    "station": "戸越銀座駅",
+    "address": "平塚2-18-10",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E9%BA%BA%20%E5%AE%B6%E9%81%93%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E5%B9%B3%E5%A1%9A2-18-10",
+    "source": "https://tabelog.com/tokyo/A1317/A131712/13153776/"
+  },
+  "らーめん やま勝": {
+    "station": "戸越銀座駅",
+    "address": "平塚1-5-7",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E3%82%84%E3%81%BE%E5%8B%9D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E5%B9%B3%E5%A1%9A1-5-7",
+    "source": "https://tabelog.com/tokyo/A1317/A131712/13309208/"
+  },
+  "むかん 戸越銀座店": {
+    "station": "戸越駅",
+    "address": "戸越1-15-17 アパホテル1F",
+    "maps": "https://maps.app.goo.gl/HAuJpMBNL4uLgLqU9",
+    "source": "https://ramen-mukan.com/togoshiginza/"
+  },
+  "KAGOSIMA 隼人": {
+    "station": "戸越駅",
+    "address": "戸越2-7-6 1F",
+    "maps": "https://maps.app.goo.gl/SLbwmWJKjbSPLRRu9",
+    "source": "https://kagoshima-hayato.canlyhp.com/",
+    "embed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d3243.512526137641!2d139.7199735!3d35.6150895!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188af2a1009861%3A0xdda993b1c6b6f494!2zS0FHT1NJTUHpmrzkuro!5e0!3m2!1sja!2sjp!4v1782867051108!5m2!1sja!2sjp"
   }
 }

@@ -250,3 +250,43 @@ title: "ラーメン"
 #### ラーメン
 
 ![ラーメン家 がんくろ：海苔、ほうれん草、焼き豚がのった家系ラーメン](/images/ramen/gankuro-musashikoyama.jpeg)
+
+### らーめん えにし
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131712/13003424/)
+
+#### 醤油ラーメン
+
+![チャーシューとメンマがのった醤油ラーメン](/images/ramen/enishi-togoshi.jpeg)
+
+### らー麺 家道
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131712/13153776/)
+
+#### 家系ラーメン
+
+![水色の丼の家系ラーメンとライス](/images/ramen/iemichi-togoshi.jpeg)
+
+### らーめん やま勝
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131712/13309208/)
+
+#### 豚骨ラーメン
+
+![キクラゲとチャーシューがのった豚骨ラーメン](/images/ramen/yamakatsu-togoshi.jpeg)
+
+### むかん 戸越銀座店
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131712/13312821/)
+
+#### 牡蠣塩ラーメン
+
+![岩海苔と青ねぎがのった牡蠣塩ラーメン](/images/ramen/mukan-togoshi-oyster.jpeg)
+
+### KAGOSIMA 隼人
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131712/13018529/)
+
+#### 鹿児島ラーメン
+
+![もやしとチャーシューがのった鹿児島ラーメンとご飯](/images/ramen/hayato-togoshi.jpeg)
