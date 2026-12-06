@@ -189,5 +189,24 @@
     "address": "目黒1-6-14",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%AD%E8%8F%AF%E3%81%9D%E3%81%B0%20%E7%AB%B9%E3%82%80%E3%82%89%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9B%AE%E9%BB%92%E5%8C%BA%E7%9B%AE%E9%BB%921-6-14",
     "source": "https://tabelog.com/tokyo/A1316/A131601/13228658/"
+  },
+  "麺恋処 爆龍": {
+    "station": "武蔵小山駅",
+    "address": "小山4-8-5",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E6%81%8B%E5%87%A6%20%E7%88%86%E9%BE%8D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E5%B0%8F%E5%B1%B14-8-5",
+    "source": "https://musashikoyama.info/store/hazeryu/"
+  },
+  "楽観 武蔵小山店": {
+    "station": "武蔵小山駅",
+    "address": "目黒本町3-3-12 1F",
+    "maps": "https://www.google.com/maps?cid=10625378357015923196",
+    "source": "https://rakkaninc.com/locations/",
+    "embed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12972.935596267525!2d139.7018127!3d35.6219599!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x60188ad824675a75%3A0x9374ed51ee0ec9fc!2z5qW96KazIOatpuiUteWwj-WxsQ!5e0!3m2!1sja!2sjp!4v1685431325016!5m2!1sja!2sjp"
+  },
+  "ラーメン家 がんくろ": {
+    "station": "武蔵小山駅",
+    "address": "荏原3-3-20",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%E5%AE%B6%20%E3%81%8C%E3%82%93%E3%81%8F%E3%82%8D%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E8%8D%8F%E5%8E%9F3-3-20",
+    "source": "https://www.setaga-ya.com/store/gankuro/"
   }
 }

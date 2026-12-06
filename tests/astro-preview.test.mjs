@@ -162,10 +162,10 @@ test('Hatena counts use the canonical URL and appear once at the bottom of each 
   }
 });
 
-test('the ramen notebook includes all 32 shops, 33 photos and station labels on the existing URL', () => {
+test('the ramen notebook includes all 35 shops, 37 photos and station labels on the existing URL', () => {
   const html = read('note/ramen/index.html');
   assert.match(html,/rel="canonical" href="https:\/\/takecian\.github\.io\/note\/ramen\//);
-  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 32);
+  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 35);
   assert.match(html, /<h2[^>]*>六本木周辺<\/h2>/);
   assert.match(html, /<h3[^>]*>一風堂 六本木店/);
   assert.equal([...html.matchAll(/#六本木駅/g)].length, 15);
@@ -189,17 +189,24 @@ test('the ramen notebook includes all 32 shops, 33 photos and station labels on 
   assert.ok(meguro.includes('麺家 黒'));
   assert.ok(meguro.includes('づゅる麺 池田'));
   assert.ok(meguro.includes('中華そば 竹むら'));
+  const musashi = html.match(/<h2[^>]*>武蔵小山・戸越周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(musashi);
+  assert.equal([...musashi.matchAll(/class="ramen-card"/g)].length, 3);
+  assert.equal([...musashi.matchAll(/#武蔵小山駅/g)].length, 3);
+  assert.equal([...musashi.matchAll(/<img /g)].length, 4);
+  assert.match(musashi, /hazeryu-chukasoba\.jpg[\s\S]*hazeryu-mazesoba\.jpg/);
+  assert.match(musashi, /楽観 武蔵小山店のGoogle マップ/);
   assert.match(html,/一三五 醤油/);
   assert.match(html,/一三五 味噌/);
   const photos = [...html.matchAll(/src="(\/images\/ramen\/thumbs\/[^"]+)"/g)];
-  assert.equal(photos.length, 33);
+  assert.equal(photos.length, 37);
   for (const [, path] of photos) {
     const photo = fs.readFileSync('dist' + decodeURIComponent(path));
     assert(photo.length < 60000);
     assert(!photo.includes(Buffer.from('Exif\0\0')));
   }
-  assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 3);
-  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 28);
+  assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 4);
+  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 31);
   assert.equal([...html.matchAll(/食べログで見る/g)].length, 4);
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });

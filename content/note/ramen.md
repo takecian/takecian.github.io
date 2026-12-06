@@ -220,3 +220,33 @@ title: "ラーメン"
 #### 中華そば
 
 ![細麺とチャーシュー、メンマ、青ねぎの中華そば](/images/ramen/takemura-meguro.jpeg)
+
+## 武蔵小山・戸越周辺
+
+### 麺恋処 爆龍
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131710/13178446/)
+
+#### 中華そば
+
+![麺恋処 爆龍：味玉、もやし、炙りチャーシューがのった中華そば](/images/ramen/hazeryu-chukasoba.jpeg)
+
+#### まぜそば
+
+![麺恋処 爆龍：卵黄、もやし、キクラゲがのったまぜそば](/images/ramen/hazeryu-mazesoba.jpeg)
+
+### 楽観 武蔵小山店
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131710/13169258/)
+
+#### 琥珀（醤油）
+
+![楽観 武蔵小山店：刻み玉ねぎとチャーシューがのった醤油ラーメン](/images/ramen/rakkan-musashikoyama-kohaku.jpeg)
+
+### ラーメン家 がんくろ
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131710/13276173/)
+
+#### ラーメン
+
+![ラーメン家 がんくろ：海苔、ほうれん草、焼き豚がのった家系ラーメン](/images/ramen/gankuro-musashikoyama.jpeg)
