@@ -251,6 +251,14 @@ title: "ラーメン"
 
 ![ラーメン家 がんくろ：海苔、ほうれん草、焼き豚がのった家系ラーメン](/images/ramen/gankuro-musashikoyama.jpeg)
 
+### 九州ラーメン 銀嶺
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131710/13112621/)
+
+#### 豚骨ラーメン
+
+![チャーシューと煮玉子、青ねぎ、海苔がのった豚骨ラーメン](/images/ramen/ginrei-musashikoyama.jpeg)
+
 ### らーめん えにし
 
 [食べログ](https://tabelog.com/tokyo/A1317/A131712/13003424/)
