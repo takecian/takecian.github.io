@@ -3,10 +3,13 @@ const { notebook } = Astro.props;
 ---
 <section class="ramen-notebook" aria-label="訪れたラーメン店">
   <p class="ramen-intro">{notebook.intro}<span>{notebook.shops.length}軒</span></p>
+  {notebook.sections.map((section) => (
+  <section class="ramen-area">
+    <h2>{section.name}</h2>
   <ol class="ramen-grid">
-    {notebook.shops.map((shop) => (
+    {section.shops.map((shop) => (
       <li class="ramen-card">
-        <h2>{shop.name}{shop.station && <span class="station"><span aria-hidden="true"> - </span>#{shop.station}</span>}</h2>
+        <h3>{shop.name}{shop.station && <span class="station"><span aria-hidden="true"> - </span>#{shop.station}</span>}</h3>
         <div class="ramen-photos">
           {shop.photos.map((photo) => (
             <figure>
@@ -33,6 +36,8 @@ const { notebook } = Astro.props;
       </li>
     ))}
   </ol>
+  </section>
+  ))}
 </section>
 
 <script>
@@ -50,9 +55,11 @@ const { notebook } = Astro.props;
 <style>
   .ramen-intro { display: flex; gap: .9rem; flex-wrap: wrap; align-items: center; color: var(--sub); margin-block: 0 1.3rem; }
   .ramen-intro span { background: var(--wash); color: var(--green); border-radius: 2rem; padding: .12rem .68rem; font-size: .8rem; }
+  .ramen-area + .ramen-area { margin-block-start: 2rem; }
+  .ramen-area > h2 { margin: 0 0 1rem; }
   .ramen-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr)); gap: 1rem; align-items: start; }
   .ramen-card { min-inline-size: 0; border: 1px solid var(--line); background: var(--white); border-radius: .85rem; padding: 1rem; }
-  .ramen-card h2 { font-size: 1.06rem; line-height: 1.5; margin: 0 0 .8rem; }
+  .ramen-card h3 { font-size: 1.06rem; line-height: 1.5; margin: 0 0 .8rem; }
   .station { white-space: nowrap; color: var(--green); font-weight: 600; font-size: .83rem; }
   .ramen-photos { display: flex; flex-wrap: wrap; gap: .5rem; }
   .ramen-photos figure { margin: 0; min-inline-size: 0; flex: 0 1 13rem; }

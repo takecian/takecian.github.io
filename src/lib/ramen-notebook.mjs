@@ -9,6 +9,8 @@ const markdown = new MarkdownIt();
 export function ramenNotebook(body) {
   const intro = [];
   const shops = [];
+  const sections = [];
+  let section;
   let shop;
   let caption;
   const tokens = markdown.parse(body, {});
@@ -19,11 +21,17 @@ export function ramenNotebook(body) {
     }
     const previous = tokens[i - 1];
     if (previous?.tag === 'h2') {
+      section = { name: token.content, shops: [] };
+      sections.push(section);
+      shop = undefined;
+      caption = undefined;
+    } else if (previous?.tag === 'h3' && section) {
       const location = Object.hasOwn(locations, token.content) ? locations[token.content] : {};
       shop = { name: token.content, photos: [], ...location };
       shops.push(shop);
+      section.shops.push(shop);
       caption = undefined;
-    } else if (previous?.tag === 'h3' && shop) {
+    } else if (previous?.tag === 'h4' && shop) {
       caption = token.content;
     } else if (!shop) {
       intro.push(token.content);
@@ -50,5 +58,5 @@ export function ramenNotebook(body) {
       return null;
     }
   }
-  return shops.length && shops.every((place) => place.photos.length) ? { intro: intro.join(' '), shops } : null;
+  return shops.length && shops.every((place) => place.photos.length) ? { intro: intro.join(' '), shops, sections } : null;
 }

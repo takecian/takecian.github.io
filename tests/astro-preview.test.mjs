@@ -166,6 +166,8 @@ test('the ramen notebook includes all 24 shops, 25 photos and station labels on 
   const html = read('note/ramen/index.html');
   assert.match(html,/rel="canonical" href="https:\/\/takecian\.github\.io\/note\/ramen\//);
   assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 24);
+  assert.match(html, /<h2[^>]*>六本木周辺<\/h2>/);
+  assert.match(html, /<h3[^>]*>一風堂 六本木店/);
   assert.equal([...html.matchAll(/#六本木駅/g)].length, 15);
   assert.equal([...html.matchAll(/#赤坂駅/g)].length, 2);
   assert.equal([...html.matchAll(/#大門駅/g)].length, 1);
