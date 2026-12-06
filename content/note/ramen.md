@@ -167,6 +167,30 @@ title: "ラーメン"
 
 ![鶏そば十番156 麻布十番本店のラーメン](/images/ramen/%E9%B6%8F%E3%81%9D%E3%81%B0%E5%8D%81%E7%95%AA156_%E9%BA%BB%E5%B8%83%E5%8D%81%E7%95%AA%E6%9C%AC%E5%BA%97.jpeg)
 
+## 渋谷周辺
+
+### 元祖油堂
+
+#### 油そば
+
+![チャーシュー、メンマ、青ねぎがのった油そば](/images/ramen/shibuya-aburado.jpeg)
+
+### 一蘭
+
+#### とんこつラーメン
+
+![秘伝のたれがのったとんこつラーメン](/images/ramen/shibuya-ichiran.jpeg)
+
+### HACHI
+
+#### ラーメンと餃子
+
+![黒い丼のラーメンと焼き餃子](/images/ramen/shibuya-hachi-gyoza.jpeg)
+
+#### ラーメンと春巻き
+
+![煮玉子とメンマがのったラーメンと春巻き](/images/ramen/shibuya-hachi-spring-rolls.jpeg)
+
 ## 目黒周辺
 
 ### 麺屋 藤しろ

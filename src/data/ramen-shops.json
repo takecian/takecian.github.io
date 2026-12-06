@@ -245,5 +245,15 @@
     "address": "小山2-6-10",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B9%9D%E5%B7%9E%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E9%8A%80%E5%B6%BA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E5%93%81%E5%B7%9D%E5%8C%BA%E5%B0%8F%E5%B1%B12-6-10",
     "source": "https://tabelog.com/tokyo/A1317/A131710/13112621/"
+  },
+  "元祖油堂": {
+    "station": "渋谷駅",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E5%85%83%E7%A5%96%E6%B2%B9%E5%A0%82%20%E6%B8%8B%E8%B0%B7",
+    "source": "https://shop.ganso-aburado.com/japan/東京都/渋谷区/"
+  },
+  "一蘭": {
+    "station": "渋谷駅",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%20%E6%B8%8B%E8%B0%B7",
+    "source": "https://ichiran.com/shop/area-tokyo.html"
   }
 }
