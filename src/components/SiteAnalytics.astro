@@ -1,0 +1,61 @@
+---
+const { measurementId } = Astro.props;
+---
+<details id="site-analytics">
+  <summary>アクセス解析の設定</summary>
+  <p>許可すると、閲覧したページのアクセス統計を Google Analytics に送信します。いつでもここで変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google でのデータの使用</a></p>
+  <p id="site-analytics-status" role="status">アクセス解析はオフです。</p>
+  <button type="button" id="site-analytics-enable" disabled>許可する</button>
+  <button type="button" id="site-analytics-disable" disabled>オフにする</button>
+</details>
+<script define:vars={{ measurementId }}>
+  const key = 'takecian.analytics-consent';
+  const enable = document.getElementById('site-analytics-enable');
+  const disable = document.getElementById('site-analytics-disable');
+  const status = document.getElementById('site-analytics-status');
+  function isAllowed() {
+    try { return localStorage.getItem(key) === 'granted'; }
+    catch { return false; }
+  }
+  function showState(allowed) {
+    enable.disabled = allowed;
+    disable.disabled = !allowed;
+    status.textContent = allowed ? 'アクセス解析はオンです。' : 'アクセス解析はオフです。';
+  }
+  function start() {
+    if (location.origin !== 'https://takecian.github.io' || document.querySelector('script[data-site-ga4]')) return;
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { window.dataLayer.push(arguments); }
+    gtag('js', new Date());
+    gtag('config', measurementId, {
+      page_location: location.origin + location.pathname,
+      allow_google_signals: false,
+      allow_ad_personalization_signals: false,
+    });
+    const tag = document.createElement('script');
+    tag.async = true;
+    tag.dataset.siteGa4 = '';
+    tag.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(measurementId);
+    document.head.appendChild(tag);
+  }
+  enable.addEventListener('click', () => {
+    try { localStorage.setItem(key, 'granted'); }
+    catch { status.textContent = '設定を保存できないため、アクセス解析はオフのままです。'; return; }
+    showState(true);
+    start();
+  });
+  disable.addEventListener('click', () => {
+    window['ga-disable-' + measurementId] = true;
+    try { localStorage.removeItem(key); }
+    catch { status.textContent = '設定を保存できませんでした。このページでは解析を停止しました。'; return; }
+    showState(false);
+    location.reload();
+  });
+  showState(isAllowed());
+  if (isAllowed()) start();
+</script>
+<style>
+  details { font-size: .85rem; color: var(--sub); margin-block: 0 1.4rem; }
+  summary { cursor: pointer; }
+  p { margin-block: .4rem; }
+</style>

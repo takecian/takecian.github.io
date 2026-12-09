@@ -33,9 +33,12 @@ jobs:
           cache: npm
       - run: npm ci
       - run: npm run build:release
+        env:
+          PAGES_GA4_MEASUREMENT_ID: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/master' && vars.PAGES_GA4_MEASUREMENT_ID || '' }}
       - run: npm test
         env:
           ASTRO_PAGES_RELEASE: '1'
+          PAGES_GA4_MEASUREMENT_ID: ${{ github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/master' && vars.PAGES_GA4_MEASUREMENT_ID || '' }}
       - uses: actions/upload-pages-artifact@v4
         if: github.event_name == 'workflow_dispatch' && inputs.publish && github.ref == 'refs/heads/master'
         with:

@@ -236,3 +236,21 @@ test('the ramen notebook includes all 46 shops, 49 photos and station labels on 
   assert.equal([...html.matchAll(/食べログで見る/g)].length, 4);
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });
+
+test('GA4 is only offered in an enabled release and never loads before consent', () => {
+  const id = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
+  const expected = isRelease && /^G-[A-Z0-9]{8,20}$/.test(id);
+  for (const path of ['index.html', 'note/ramen/index.html', 'posts/2026-05-31_diary/index.html']) {
+    const html = read(path);
+    assert.equal([...html.matchAll(/id="site-analytics"/g)].length, expected ? 1 : 0, path);
+    assert.doesNotMatch(html, /<script[^>]+src=["']https:\/\/www\.googletagmanager\.com/);
+    if (expected) {
+      assert.ok(html.includes(id), path);
+      assert.match(html, /if \(isAllowed\(\)\) start\(\)/);
+      assert.match(html, /allow_google_signals: false/);
+    }
+  }
+  for (const path of ['my-tv-side-control/privacy/index.html', 'my-tv-side-control/support/index.html', 'delayed-camera/privacy/index.html']) {
+    assert.doesNotMatch(read(path), /id="site-analytics"/);
+  }
+});

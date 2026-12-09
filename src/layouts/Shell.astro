@@ -1,6 +1,9 @@
 ---
+import SiteAnalytics from "../components/SiteAnalytics.astro";
 import { isRelease } from "../lib/pages-release.mjs";
 const { title, kind = 'ページ', canonical = Astro.url.pathname, description = 'takecianの日記・個人開発メモ。' } = Astro.props;
+const analyticsId = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
+const showAnalytics = isRelease && /^G-[A-Z0-9]{8,20}$/.test(analyticsId) && Astro.response.status !== 404;
 const nav = [['/posts/','Posts'],['/work/work/','Work'],['/note/','Note'],['/about/about/','About']];
 const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/')[1]+'/');
 ---
@@ -30,6 +33,7 @@ const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/
     <div><strong>takecian</strong><span> · {kind}</span></div>
     <a href="/index.xml">RSS ↗</a>
   </footer>
+  {showAnalytics && <div class="frame"><SiteAnalytics measurementId={analyticsId} /></div>}
 </body>
 </html>
 <style is:global>
