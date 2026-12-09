@@ -77,6 +77,12 @@ title: "ラーメン"
 
 ![赤坂麺処 友のラーメン](/images/ramen/赤坂麺処_友.jpeg)
 
+### 赤坂麺処 牡蠣や
+
+[Google マップ](https://www.google.com/maps/search/?api=1&query=%E8%B5%A4%E5%9D%82%E9%BA%BA%E5%87%A6%20%E7%89%A1%E8%A0%A3%E3%82%84&query_place_id=ChIJQxCDsgKLGGARf5FYnILWulI)
+
+![赤坂麺処 牡蠣やの牡蠣ラーメン](/images/ramen/akasaka-kakiya.jpeg)
+
 ### 元祖久留米らーめん 福ヤ 麻布十番店
 
 [食べログ](https://tabelog.com/tokyo/A1307/A130702/13116182/)
