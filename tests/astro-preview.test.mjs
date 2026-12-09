@@ -162,20 +162,25 @@ test('Hatena counts use the canonical URL and appear once at the bottom of each 
   }
 });
 
-test('the ramen notebook includes all 45 shops, 48 photos and station labels on the existing URL', () => {
+test('the ramen notebook includes all 46 shops, 49 photos and station labels on the existing URL', () => {
   const html = read('note/ramen/index.html');
   assert.match(html,/rel="canonical" href="https:\/\/takecian\.github\.io\/note\/ramen\//);
-  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 45);
+  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 46);
   assert.match(html, /<h2[^>]*>六本木周辺<\/h2>/);
   assert.match(html, /<h3[^>]*>一風堂 六本木店/);
   const roppongi = html.match(/<h2[^>]*>六本木周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
   assert.ok(roppongi);
+  const kaishin = roppongi.match(/<h3[^>]*>麺処かいしん 六本木店(<span[\s\S]*?)<\/li>/)?.[1];
+  assert.ok(kaishin);
+  assert.match(kaishin, /#六本木駅/);
+  assert.match(kaishin, /roppongi-kaishin[.]jpg[^>]*loading="lazy"/);
+  assert.ok(kaishin.includes('https://www.google.com/maps/search/?api=1&amp;query=%E9%BA%BA%E5%87%A6%E3%81%8B%E3%81%84%E3%81%97%E3%82%93%20%E5%85%AD%E6%9C%AC%E6%9C%A8%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A83-11-7%20%E6%B5%B7%E4%B8%8A%E3%83%93%E3%83%AB1F'));
   const kakiya = roppongi.match(/<h3[^>]*>赤坂麺処 牡蠣や(<span[\s\S]*?)<\/li>/)?.[1];
   assert.ok(kakiya);
   assert.match(kakiya, /#赤坂駅/);
   assert.match(kakiya, /akasaka-kakiya[.]jpg/);
   assert.match(kakiya, /query_place_id=ChIJQxCDsgKLGGARf5FYnILWulI/);
-  assert.equal([...html.matchAll(/#六本木駅/g)].length, 15);
+  assert.equal([...html.matchAll(/#六本木駅/g)].length, 16);
   assert.equal([...html.matchAll(/#赤坂駅/g)].length, 3);
   assert.equal([...html.matchAll(/#大門駅/g)].length, 1);
   assert.equal([...html.matchAll(/#麻布十番駅/g)].length, 4);
@@ -220,14 +225,14 @@ test('the ramen notebook includes all 45 shops, 48 photos and station labels on 
   assert.match(html,/一三五 醤油/);
   assert.match(html,/一三五 味噌/);
   const photos = [...html.matchAll(/src="(\/images\/ramen\/thumbs\/[^"]+)"/g)];
-  assert.equal(photos.length, 48);
+  assert.equal(photos.length, 49);
   for (const [, path] of photos) {
     const photo = fs.readFileSync('dist' + decodeURIComponent(path));
     assert(photo.length < 60000);
     assert(!photo.includes(Buffer.from('Exif\0\0')));
   }
   assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 5);
-  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 40);
+  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 41);
   assert.equal([...html.matchAll(/食べログで見る/g)].length, 4);
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });

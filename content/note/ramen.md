@@ -15,6 +15,12 @@ title: "ラーメン"
 
 ![乃木坂 まる彦らーめんのうにつけ麺。太麺にレモンと煮玉子、別の器にうにのつけ汁](/images/ramen/maruhiko-uni-tsukemen.jpeg)
 
+### 麺処かいしん 六本木店
+
+[Google マップ](https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%87%A6%E3%81%8B%E3%81%84%E3%81%97%E3%82%93%20%E5%85%AD%E6%9C%AC%E6%9C%A8%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A83-11-7%20%E6%B5%B7%E4%B8%8A%E3%83%93%E3%83%AB1F)
+
+![麺処かいしん 六本木店のはまぐりラーメン](/images/ramen/roppongi-kaishin.jpeg)
+
 ### 一風堂 六本木店
 
 [食べログ](https://tabelog.com/tokyo/A1307/A130701/13005378/)

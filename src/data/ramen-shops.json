@@ -1,4 +1,10 @@
 {
+  "麺処かいしん 六本木店": {
+    "station": "六本木駅",
+    "address": "六本木3-11-7 海上ビル1F",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E9%BA%BA%E5%87%A6%E3%81%8B%E3%81%84%E3%81%97%E3%82%93%20%E5%85%AD%E6%9C%AC%E6%9C%A8%E5%BA%97%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E6%B8%AF%E5%8C%BA%E5%85%AD%E6%9C%AC%E6%9C%A83-11-7%20%E6%B5%B7%E4%B8%8A%E3%83%93%E3%83%AB1F",
+    "source": "https://tabelog.com/tokyo/A1307/A130701/13286685/"
+  },
   "赤坂麺処 牡蠣や": {
     "station": "赤坂駅",
     "address": "赤坂3-13-5 鈴木屋ビル",
