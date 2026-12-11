@@ -334,3 +334,29 @@ title: "ラーメン"
 #### 鹿児島ラーメン
 
 ![もやしとチャーシューがのった鹿児島ラーメンとご飯](/images/ramen/hayato-togoshi.jpeg)
+
+## 川崎周辺
+
+### 新橋ニューともちんラーメン 川崎駅前店
+
+[食べログ](https://tabelog.com/kanagawa/A1405/A140501/14094453/)
+
+![澄んだスープにチャーシュー、メンマ、たっぷりのねぎがのった中華そば](/images/ramen/kawasaki-tomochin.jpeg)
+
+### 一蘭 川崎店
+
+[食べログ](https://tabelog.com/kanagawa/A1405/A140501/14003853/)
+
+![赤い秘伝のたれがのったとんこつラーメン](/images/ramen/kawasaki-ichiran.jpeg)
+
+### ラーメン暖暮 川崎店
+
+[食べログ](https://tabelog.com/kanagawa/A1405/A140501/14044817/)
+
+![青ねぎとごま、チャーシューがのったとんこつラーメンとご飯](/images/ramen/kawasaki-danbo.jpeg)
+
+### ラーメン 武松家
+
+[食べログ](https://tabelog.com/kanagawa/A1405/A140501/14066170/)
+
+![黒い丼に海苔、ほうれん草、チャーシューとうずらの卵がのった家系ラーメン](/images/ramen/kawasaki-iekei.jpeg)

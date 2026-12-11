@@ -267,5 +267,30 @@
     "station": "渋谷駅",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%20%E6%B8%8B%E8%B0%B7",
     "source": "https://ichiran.com/shop/area-tokyo.html"
+  },
+  "新橋ニューともちんラーメン 川崎駅前店": {
+    "station": "京急川崎駅",
+    "address": "川崎区駅前本町8-19",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E6%96%B0%E6%A9%8B%E3%83%8B%E3%83%A5%E3%83%BC%E3%81%A8%E3%82%82%E3%81%A1%E3%82%93%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E5%B7%9D%E5%B4%8E%E9%A7%85%E5%89%8D%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E9%A7%85%E5%89%8D%E6%9C%AC%E7%94%BA8-19",
+    "source": "https://tabelog.com/kanagawa/A1405/A140501/14094453/"
+  },
+  "一蘭 川崎店": {
+    "station": "京急川崎駅",
+    "address": "川崎区砂子2-4-5",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E4%B8%80%E8%98%AD%20%E5%B7%9D%E5%B4%8E%E5%BA%97%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E7%A0%82%E5%AD%902-4-5",
+    "source": "https://ichiran.com/shop/kanto/kawasaki/"
+  },
+  "ラーメン暖暮 川崎店": {
+    "station": "京急川崎駅",
+    "address": "川崎区砂子2-2-5",
+    "maps": "https://www.google.com/maps?cid=5154256994184886869",
+    "source": "https://www.kawasaki-nakamise.jp/gourmet/gourmet_shop004.php",
+    "embed": "https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d12987.925489044217!2d139.699644!3d35.529458!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0:0x4787996d83767a55!2z44Go44KT44GT44Gk44Op44O844Oh44OzIOaaluaariDlt53ltI7ku7LopovkuJbpgJrlupc!5e0!3m2!1sja!2sjp!4v1643929437031!5m2!1sja!2sjp"
+  },
+  "ラーメン 武松家": {
+    "station": "京急川崎駅",
+    "address": "川崎区砂子2-1-11 IK第7川崎ビル1F",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%AD%A6%E6%9D%BE%E5%AE%B6%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E7%A0%82%E5%AD%902-1-11%20IK%E7%AC%AC7%E5%B7%9D%E5%B4%8E%E3%83%93%E3%83%AB1F&query_place_id=ChIJIait8aJgGGARp00_RCMvTLI",
+    "source": "https://tabelog.com/kanagawa/A1405/A140501/14066170/"
   }
 }

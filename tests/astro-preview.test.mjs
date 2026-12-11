@@ -162,10 +162,10 @@ test('Hatena counts use the canonical URL and appear once at the bottom of each 
   }
 });
 
-test('the ramen notebook includes all 46 shops, 49 photos and station labels on the existing URL', () => {
+test('the ramen notebook includes all 50 shops, 53 photos and station labels on the existing URL', () => {
   const html = read('note/ramen/index.html');
   assert.match(html,/rel="canonical" href="https:\/\/takecian\.github\.io\/note\/ramen\//);
-  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 46);
+  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 50);
   assert.match(html, /<h2[^>]*>六本木周辺<\/h2>/);
   assert.match(html, /<h3[^>]*>一風堂 六本木店/);
   const roppongi = html.match(/<h2[^>]*>六本木周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
@@ -222,17 +222,38 @@ test('the ramen notebook includes all 46 shops, 49 photos and station labels on 
   assert.equal([...musashi.matchAll(/#戸越銀座駅/g)].length, 3);
   assert.equal([...musashi.matchAll(/#戸越駅/g)].length, 2);
   assert.match(musashi, /KAGOSIMA 隼人のGoogle マップ/);
+  const kawasaki = html.match(/<h2[^>]*>川崎周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
+  assert.ok(kawasaki);
+  const kawasakiCards = [...kawasaki.matchAll(/<li class="ramen-card"[^>]*>([\s\S]*?)<\/li>/g)].map(([, card]) => card);
+  const kawasakiShops = [
+    ['新橋ニューともちんラーメン 川崎駅前店', '京急川崎駅', 'tomochin'],
+    ['一蘭 川崎店', '京急川崎駅', 'ichiran'],
+    ['ラーメン暖暮 川崎店', '京急川崎駅', 'danbo'],
+    ['ラーメン 武松家', '京急川崎駅', 'iekei'],
+  ];
+  assert.equal(kawasakiCards.length, kawasakiShops.length);
+  for (const [index, [name, station, photo]] of kawasakiShops.entries()) {
+    const card = kawasakiCards[index];
+    assert.ok(card.includes(name));
+    assert.ok(card.includes('#' + station));
+    assert.ok(card.includes('/images/ramen/thumbs/kawasaki-' + photo + '.jpg'));
+    assert.match(card, /loading="lazy"/);
+    assert.match(card, /href="https:\/\/www\.google\.com\/maps/);
+    assert.ok(fs.existsSync('dist/images/ramen/kawasaki-' + photo + '.jpeg'));
+  }
+  assert.match(kawasakiCards[3], /query_place_id=ChIJIait8aJgGGARp00_RCMvTLI/);
+  assert.match(kawasakiCards[2], /<template[^>]*><iframe [^>]*title="ラーメン暖暮 川崎店のGoogle マップ"/);
   assert.match(html,/一三五 醤油/);
   assert.match(html,/一三五 味噌/);
   const photos = [...html.matchAll(/src="(\/images\/ramen\/thumbs\/[^"]+)"/g)];
-  assert.equal(photos.length, 49);
+  assert.equal(photos.length, 53);
   for (const [, path] of photos) {
     const photo = fs.readFileSync('dist' + decodeURIComponent(path));
     assert(photo.length < 60000);
     assert(!photo.includes(Buffer.from('Exif\0\0')));
   }
-  assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 5);
-  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 41);
+  assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 6);
+  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 45);
   assert.equal([...html.matchAll(/食べログで見る/g)].length, 4);
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });
