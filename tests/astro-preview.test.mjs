@@ -240,7 +240,12 @@ test('the ramen notebook includes all 46 shops, 49 photos and station labels on 
 test('GA4 is only offered in an enabled release and never loads before consent', () => {
   const id = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
   const expected = isRelease && /^G-[A-Z0-9]{8,20}$/.test(id);
-  for (const path of ['index.html', 'note/ramen/index.html', 'posts/index.html', 'posts/2026-05-31_diary/index.html']) {
+  for (const path of [
+    'index.html', 'page/2/index.html', 'posts/index.html', 'posts/page/2/index.html',
+    'posts/2026-05-31_diary/index.html', 'note/index.html', 'note/ramen/index.html',
+    'note/cooking/index.html', 'work/index.html', 'work/work/index.html',
+    'about/index.html', 'about/about/index.html',
+  ]) {
     const html = read(path);
     assert.equal([...html.matchAll(/id="site-analytics"/g)].length, expected ? 1 : 0, path);
     assert.doesNotMatch(html, /<script[^>]+src=["']https:\/\/www\.googletagmanager\.com/);
@@ -251,8 +256,8 @@ test('GA4 is only offered in an enabled release and never loads before consent',
     }
   }
   for (const path of [
-    'work/cospa_privacypolicy/index.html', 'about/about/index.html',
-    'work/work/index.html', 'note/index.html', '404.html',
+    'work/cospa_privacypolicy/index.html', 'work/checklista_privacypolicy/index.html',
+    '404.html',
     'my-tv-side-control/privacy/index.html', 'my-tv-side-control/support/index.html',
     'delayed-camera/privacy/index.html',
   ]) {

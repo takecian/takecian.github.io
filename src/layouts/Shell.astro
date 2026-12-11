@@ -4,8 +4,13 @@ import { isRelease } from "../lib/pages-release.mjs";
 const { title, kind = 'ページ', canonical = Astro.url.pathname, description = 'takecianの日記・個人開発メモ。' } = Astro.props;
 const analyticsId = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
 const analyticsPath = Astro.url.pathname.replace(/\/$/, '') || '/';
-const isAnalyticsPage = analyticsPath === '/' || analyticsPath === '/posts'
-  || analyticsPath.startsWith('/posts/') || analyticsPath === '/note/ramen';
+const isAppInfoPage = analyticsPath.split('/').some((segment) =>
+  /(?:^|[-_])(?:privacy(?:[-_]?policy)?|support)$/i.test(segment)
+);
+const isAnalyticsPage = !isAppInfoPage && (
+  analyticsPath === '/' || /^\/page\/\d+$/.test(analyticsPath)
+  || /^\/(?:posts|note|work|about)(?:\/|$)/.test(analyticsPath)
+);
 const showAnalytics = isAnalyticsPage && isRelease && /^G-[A-Z0-9]{8,20}$/.test(analyticsId) && Astro.response.status !== 404;
 const nav = [['/posts/','Posts'],['/work/work/','Work'],['/note/','Note'],['/about/about/','About']];
 const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/')[1]+'/');
