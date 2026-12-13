@@ -147,18 +147,25 @@ test('WordPress video URLs and Hugo shortcodes become playable without changing 
   assert.match(read('posts/2018-12-30_diary/index.html'), /href="https:\/\/youtu.be\/XJreRR0cC3E" data-youtube-id="XJreRR0cC3E"/);
 });
 
-test('Hatena counts use the canonical URL and appear once at the bottom of each post only', () => {
+test('the official Hatena icon and counter use the canonical article URL, only on individual posts', () => {
   const allPosts = entries.filter((entry) => entry.section === 'posts');
   for (const post of allPosts) {
     const html = read(routeFile(post.url));
     const canonical = html.match(/rel="canonical" href="([^"]+)"/)?.[1];
     assert.equal(canonical, new URL(post.url, 'https://takecian.github.io').href);
-    assert.equal(html.split('https://b.hatena.ne.jp/entry/image/' + canonical).length, 2);
-    assert(html.includes('href="https://b.hatena.ne.jp/entry/' + canonical + '"'));
-    assert.match(html, /<footer class="hatena-bookmarks"[^>]*>.*?<\/footer><\/article>/s);
+    assert.equal(html.split('class="hatena-bookmark-button"').length, 2);
+    assert.equal(html.split('/js/v4/bookmark_button.js').length, 2);
+    assert(html.includes('data-hatena-bookmark-url="' + canonical + '"'));
+    assert(html.includes('data-hatena-bookmark-layout="basic-counter"'));
+    assert(html.includes('href="https://b.hatena.ne.jp/entry/panel/?url=' + encodeURIComponent(canonical) + '#bbutton"'));
+    assert(html.includes('https://b.st-hatena.com/images/entry-button/button-only@2x.png'));
+    assert(!html.includes('b.hatena.ne.jp/entry/image/'));
+    assert(html.indexOf('class="hatena-bookmarks"') < html.indexOf('</footer></article>'));
   }
-  for (const file of ['index.html','posts/index.html','posts/page/2/index.html','work/cospa_privacypolicy/index.html']) {
-    assert.doesNotMatch(read(file), /b\.hatena\.ne\.jp\/entry\/image\//);
+  for (const file of ['index.html','posts/index.html','posts/page/2/index.html','note/ramen/index.html','work/cospa_privacypolicy/index.html']) {
+    const html = read(file);
+    assert(!html.includes('hatena-bookmark-button'), file);
+    assert(!html.includes('/js/v4/bookmark_button.js'), file);
   }
 });
 

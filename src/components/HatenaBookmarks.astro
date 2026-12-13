@@ -2,30 +2,33 @@
 interface Props { canonical: URL }
 const { canonical } = Astro.props;
 const url = canonical.href;
-const entry = 'https://b.hatena.ne.jp/entry/' + url;
-const count = 'https://b.hatena.ne.jp/entry/image/' + url;
+const panel = 'https://b.hatena.ne.jp/entry/panel/?url=' + encodeURIComponent(url) + '#bbutton';
+const label = 'このエントリーをはてなブックマークに追加';
 ---
 <footer class="hatena-bookmarks">
-  <a href={entry}>
-    <span>はてなブックマーク</span>
-    <img src={count} alt="ブックマーク件数" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
+  <a
+    href={panel}
+    class="hatena-bookmark-button"
+    data-hatena-bookmark-url={url}
+    data-hatena-bookmark-layout="basic-counter"
+    data-hatena-bookmark-lang="ja"
+    title={label}
+  >
+    <img src="https://b.st-hatena.com/images/entry-button/button-only@2x.png" alt={label} width="20" height="20" loading="lazy" decoding="async" referrerpolicy="no-referrer" />
   </a>
+  <script is:inline async src="https://b.st-hatena.com/c5fb71e6cbd03d6478c09977ac98002927754650/js/v4/bookmark_button.js" referrerpolicy="no-referrer"></script>
 </footer>
 <style>
   .hatena-bookmarks {
     border-block-start: 1px solid var(--line);
     margin-block-start: 2rem;
     padding-block-start: 1rem;
-    font-size: .9rem;
+    min-block-size: 24px;
   }
   a {
     display: inline-flex;
+    min-inline-size: 24px;
     min-block-size: 24px;
     align-items: center;
-    flex-wrap: wrap;
-    gap: .5rem;
-  }
-  img {
-    max-inline-size: 100%;
   }
 </style>
