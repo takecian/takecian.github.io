@@ -40,6 +40,10 @@ function readEntries() {
         data.status === 'draft' || (date !== null && Date.parse(date) > now);
       return { file, slug, url: '/' + slug + '/', section: slug.split('/')[0],
         title: String(data.title || entry.name.replace(/\.(md|html)$/,'')),
+        description: typeof data.description === 'string' ? data.description : '',
+        summary: typeof data.summary === 'string' ? data.summary : '',
+        image: typeof data.image === 'string' ? data.image : '',
+        imageAlt: typeof data.imageAlt === 'string' ? data.imageAlt : '',
         date, body, excluded, isMarkdown: entry.name.endsWith('.md') };
     })
     .sort((a,b) => (b.date || '').localeCompare(a.date || '') || a.file.localeCompare(b.file, 'ja'));
@@ -140,13 +144,21 @@ export function renderEntry(entry, issues = []) {
     allowedTags: [...sanitizeHtml.defaults.allowedTags,'img','figure','figcaption','hr','s','del','details','summary','time','picture','source','kbd','mark','sup','sub'],
     allowedAttributes: {
       '*': ['class','id','title'],
-      a: ['href','name','data-x-post-id','data-youtube-id','data-youtube-start'], img: ['src','srcset','alt','width','height','loading','decoding'],
+      a: ['href','name','target','rel','data-x-post-id','data-youtube-id','data-youtube-start'], img: ['src','srcset','alt','width','height','loading','decoding'],
       source: ['srcset','media','type'], time: ['datetime'], ol: ['start'],
       td: ['colspan','rowspan'], th: ['colspan','rowspan','scope'],
     },
     transformTags: {
       a: (tagName, attribs) => {
         for (const name of ['data-x-post-id', 'data-youtube-id', 'data-youtube-start']) delete attribs[name];
+        const safeRel = (attribs.rel || '').toLowerCase().split(/\s+/).filter((t) => ['nofollow', 'sponsored', 'noopener', 'noreferrer', 'ugc'].includes(t));
+        if (attribs.target === '_blank') {
+          attribs.rel = [...new Set([...safeRel, 'noopener'])].join(' ');
+        } else {
+          delete attribs.target;
+          if (safeRel.length) attribs.rel = [...new Set(safeRel)].join(' ');
+          else delete attribs.rel;
+        }
         const id = xPostId(attribs.href);
         if (id) attribs['data-x-post-id'] = id;
         const video = youtubeVideo(attribs.href);

@@ -30,3 +30,11 @@
 - GitHub Actions のリポジトリ変数 `PAGES_GA4_MEASUREMENT_ID` に測定 ID を設定する。空なら無効。手動の master 本番公開だけがこの値をビルドに渡し、PR・プレビューは無効。
 - トップとそのページ送り、およびナビゲーションの Posts・Note・Work・About 以下の Astro ページが対象。アプリ用プライバシー・サポートページ、独立した静的ページ、404 は対象外。閲覧者がページ下部で許可するまでは Google タグを読み込まない。
 - 公開後はページ下部で許可し、個人サイトの GA4 リアルタイムにページビューが出ることを確認する。確認後は任意でオフに戻す。計測を停止するには変数を削除して再公開する。
+
+## 検索・SNS共有用メタデータ
+
+Astroで生成するページには、title・description・canonical、OGP、Xカードを出力する。
+記事のfront matterで `description`（または `summary`）、`image`、`imageAlt` を指定できる。
+説明文の指定がなければ本文の段落から140文字以内で生成し、共有画像の指定がなければ `static/images/og-default.png` を使う。
+画像はサイトルートからのパス（例：`/images/example.jpg`）またはHTTP(S)の絶対URLを指定する。
+共通画像は `static/images/og-default.svg` が編集用ソース。変更時は `rsvg-convert static/images/og-default.svg -o static/images/og-default.png` でPNGも更新する。

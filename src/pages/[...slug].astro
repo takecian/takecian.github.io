@@ -1,4 +1,5 @@
 ---
+import { entryMetadata } from '../lib/metadata.mjs';
 import Shell from '../layouts/Shell.astro';
 import ArticleEmbeds from '../components/ArticleEmbeds.astro';
 import HatenaBookmarks from '../components/HatenaBookmarks.astro';
@@ -13,11 +14,12 @@ export function getStaticPaths() {
 const { entry, group } = Astro.props;
 const title = entry?.title || group.title;
 const body = entry ? renderEntry(entry) : '';
+const metadata = entry ? entryMetadata(entry, body) : { description: `${title}の記事一覧。takecianの日記・個人開発メモをまとめています。` };
 const notebook = entry?.slug === 'note/ramen' ? ramenNotebook(entry.body) : null;
 const date = entry && formatDate(entry.date);
 const kind = entry ? (sections[entry.section] ?? 'ページ') : group.title;
 ---
-<Shell title={title} kind={kind}>
+<Shell title={title} kind={kind} {...metadata} type={entry?.section === 'posts' ? 'article' : 'website'} publishedTime={entry?.date}>
   {entry ? <article class="prose"><header class="article-header"><p class="kicker"><a href={'/'+entry.section+'/'}>{kind}</a></p><h1>{title}</h1>{date && <time datetime={date}>{date}</time>}</header>{notebook ? <RamenNotebook notebook={notebook} /> : <div class="article-body" set:html={body} />}{(body.includes(' data-x-post-id="') || body.includes(' data-youtube-id="')) && <ArticleEmbeds />}{entry.section === 'posts' && <HatenaBookmarks canonical={new URL(Astro.url.pathname, Astro.site)} />}</article>
    : <section><header class="article-header"><p class="kicker">Archive</p><h1>{title}</h1></header><EntryList items={entries.filter((item)=>item.section===group.slug)} /></section>}
 </Shell>

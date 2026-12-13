@@ -287,3 +287,33 @@ test('GA4 is only offered in an enabled release and never loads before consent',
     if (id) assert.ok(!html.includes(id), path);
   }
 });
+
+test('pages expose matching search and social metadata with an absolute sharing image', () => {
+  for (const file of ['index.html', 'note/ramen/index.html', 'posts/2026-05-31_diary/index.html', 'posts/page/2/index.html']) {
+    const html = read(file);
+    const value = (key) => html.match(new RegExp(`<meta (?:name|property)="${key}" content="([^"]*)"`))?.[1];
+    assert(value('description'));
+    assert.equal(value('og:description'), value('description'));
+    assert.equal(value('twitter:description'), value('description'));
+    assert.equal(value('og:title'), html.match(/<title>(.*?)<\/title>/)?.[1]);
+    assert.equal(value('og:url'), html.match(/rel="canonical" href="([^"]+)"/)?.[1]);
+    assert.equal(value('og:image'), 'https://takecian.github.io/images/og-default.png');
+    assert.equal(value('twitter:image'), value('og:image'));
+    assert.equal(value('twitter:card'), 'summary_large_image');
+  }
+  assert.match(read('posts/2026-05-31_diary/index.html'), /property="og:type" content="article"/);
+  assert.match(read('index.html'), /property="og:type" content="website"/);
+  assert.notEqual(read('note/ramen/index.html').match(/name="description" content="([^"]*)"/)?.[1], read('index.html').match(/name="description" content="([^"]*)"/)?.[1]);
+  assert(fs.statSync('dist/images/og-default.png').size > 0);
+});
+
+test('metadata supports explicit front matter and strips markup from generated descriptions', async () => {
+  const { entryMetadata, imageUrl } = await import('../src/lib/metadata.mjs');
+  const explicit = entryMetadata({ title: 'Example', description: 'A &amp; B', image: '/images/example.jpg', imageAlt: 'Example photo' }, '<p>Unused text</p>');
+  assert.equal(explicit.description, 'A & B');
+  assert.equal(explicit.imageAlt, 'Example photo');
+  assert.equal(imageUrl(explicit.image, 'https://takecian.github.io'), 'https://takecian.github.io/images/example.jpg');
+  const generated = entryMetadata({ title: 'Example' }, '<p><img src="x" /></p><p>Hello <strong>world</strong> &amp; friends.</p>');
+  assert.equal(generated.description, 'Hello world & friends.');
+  assert.equal(imageUrl('javascript:alert(1)', 'https://takecian.github.io'), 'https://takecian.github.io/images/og-default.png');
+});

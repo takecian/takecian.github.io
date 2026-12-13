@@ -1,7 +1,11 @@
 ---
 import SiteAnalytics from "../components/SiteAnalytics.astro";
 import { isRelease } from "../lib/pages-release.mjs";
-const { title, kind = 'ページ', canonical = Astro.url.pathname, description = 'takecianの日記・個人開発メモ。' } = Astro.props;
+import { siteDescription, defaultImage, imageUrl } from "../lib/metadata.mjs";
+const { title, kind = 'ページ', canonical = Astro.url.pathname, description = siteDescription, image = defaultImage, imageAlt = 'takecian · Diary — tのロゴ', type = 'website', publishedTime } = Astro.props;
+const pageTitle = title === 'takecian' ? 'takecian · Diary' : title + ' · takecian';
+const canonicalUrl = new URL(canonical, Astro.site);
+const socialImage = imageUrl(image, Astro.site);
 const analyticsId = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
 const analyticsPath = Astro.url.pathname.replace(/\/$/, '') || '/';
 const isAppInfoPage = analyticsPath.split('/').some((segment) =>
@@ -24,9 +28,24 @@ const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/
   {!isRelease && <meta name="robots" content="noindex,nofollow">}
   <meta name="description" content={description}>
   <meta name="theme-color" content="#f7f6f2">
-  <link rel="canonical" href={new URL(canonical, Astro.site)}>
+  <link rel="canonical" href={canonicalUrl}>
+  <meta property="og:site_name" content="takecian">
+  <meta property="og:locale" content="ja_JP">
+  <meta property="og:type" content={type}>
+  <meta property="og:title" content={pageTitle}>
+  <meta property="og:description" content={description}>
+  <meta property="og:url" content={canonicalUrl}>
+  <meta property="og:image" content={socialImage}>
+  <meta property="og:image:alt" content={imageAlt}>
+  {image === defaultImage && <><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/png"></>}
+  {type === 'article' && publishedTime && <meta property="article:published_time" content={publishedTime}>}
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content={pageTitle}>
+  <meta name="twitter:description" content={description}>
+  <meta name="twitter:image" content={socialImage}>
+  <meta name="twitter:image:alt" content={imageAlt}>
   <link rel="alternate" type="application/rss+xml" href="/index.xml" title="takecian RSS">
-  <title>{title === 'takecian' ? 'takecian · Diary' : title + ' · takecian'}</title>
+  <title>{pageTitle}</title>
 </head>
 <body>
   <a class="skip" href="#main">本文へ</a>
@@ -77,6 +96,23 @@ const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/
   .prose figure.figure-75{max-width:min(100%,36rem)}
   .prose figcaption{color:var(--sub);font-size:.9rem;margin-top:.5rem}
   .prose .external-content a{background:var(--wash);border-radius:.35rem;padding:.3rem .6rem;display:inline-block}
-  @media (max-width:32rem){.site-header{align-items:flex-start;flex-direction:column;justify-content:center;gap:.4rem;padding-block:.8rem}.wordmark-detail{display:none}}
-  @media (prefers-color-scheme: dark){:root{--paper:#1b211d;--white:#222b25;--text:#efece5;--sub:#bec8bf;--line:#48534b;--green:#b1dbc0;--wash:#2f3e33}}
+  .prose .rakuten-card{margin:1.25rem 0;max-width:34rem}
+  .prose .rakuten-card table{display:block;width:100%;overflow:visible;margin:0}
+  .prose .rakuten-card tbody,.prose .rakuten-card tr,.prose .rakuten-card td{display:block;border:0;padding:0}
+  .prose .rakuten-card > table > tbody > tr > td > br,.prose .rakuten-card > table > tbody > tr > td > p:empty{display:none}
+  .prose .rakuten-card > table > tbody > tr > td > div{border:1px solid var(--line);border-radius:.75rem;background:var(--white);padding:.85rem}
+  .prose .rakuten-card table table tr{display:grid;grid-template-columns:minmax(7.5rem,11rem) 1fr;gap:1rem;align-items:start}
+  .prose .rakuten-card table table td:first-child{text-align:center}
+  .prose .rakuten-card table table td:first-child img{border-radius:.4rem;width:100%;max-width:11rem;height:auto}
+  .prose .rakuten-card table table td:last-child p{margin:0;font-size:.9rem;line-height:1.5;text-align:left}
+  .prose .rakuten-card table table td:last-child p a{font-weight:600;text-decoration:none}
+  .prose .rakuten-card table table td:last-child p a:hover{text-decoration:underline}
+  .prose .rakuten-card table table td:last-child p span:first-of-type{display:inline-block;margin-top:.35rem;font-weight:600;color:var(--text)}
+  .prose .rakuten-card table table td:last-child p span:last-of-type{font-size:.8rem;color:var(--sub)}
+  .prose .rakuten-card table table td:last-child > div{display:flex;align-items:center;justify-content:space-between;gap:.75rem;flex-wrap:wrap;margin-top:.75rem}
+  .prose .rakuten-card table table td:last-child > div img{height:24px;width:auto}
+  .prose .rakuten-card table table td:last-child > div a:last-child{text-decoration:none}
+  .prose .rakuten-card table table td:last-child > div a:last-child div{background:#bf0000;color:#fff;font-size:.85rem;font-weight:600;line-height:1.8;padding:.15rem .9rem;border-radius:999px;white-space:nowrap}
+  @media (max-width:32rem){.site-header{align-items:flex-start;flex-direction:column;justify-content:center;gap:.4rem;padding-block:.8rem}.wordmark-detail{display:none}.prose .rakuten-card table table tr{grid-template-columns:1fr}}
+  @media (prefers-color-scheme: dark){:root{--paper:#1b211d;--white:#222b25;--text:#efece5;--sub:#bec8bf;--line:#48534b;--green:#b1dbc0;--wash:#2f3e33}.prose .rakuten-card table table td:last-child > div img{background:#fff;padding:2px 6px;border-radius:4px}}
 </style>
