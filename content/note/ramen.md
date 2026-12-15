@@ -257,6 +257,16 @@ title: "ラーメン"
 
 ![細麺とチャーシュー、メンマ、青ねぎの中華そば](/images/ramen/takemura-meguro.jpeg)
 
+## 自由が丘周辺
+
+### 博多屋台 九州らーめん 翔太
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131703/13328402/)
+
+#### とんこつラーメン
+
+![チャーシュー、きくらげ、青ねぎがのったとんこつラーメン](/images/ramen/shota-jiyugaoka.jpeg)
+
 ## 武蔵小山・戸越周辺
 
 ### 麺恋処 爆龍

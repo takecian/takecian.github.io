@@ -292,5 +292,11 @@
     "address": "川崎区砂子2-1-11 IK第7川崎ビル1F",
     "maps": "https://www.google.com/maps/search/?api=1&query=%E3%83%A9%E3%83%BC%E3%83%A1%E3%83%B3%20%E6%AD%A6%E6%9D%BE%E5%AE%B6%20%E7%A5%9E%E5%A5%88%E5%B7%9D%E7%9C%8C%E5%B7%9D%E5%B4%8E%E5%B8%82%E5%B7%9D%E5%B4%8E%E5%8C%BA%E7%A0%82%E5%AD%902-1-11%20IK%E7%AC%AC7%E5%B7%9D%E5%B4%8E%E3%83%93%E3%83%AB1F&query_place_id=ChIJIait8aJgGGARp00_RCMvTLI",
     "source": "https://tabelog.com/kanagawa/A1405/A140501/14066170/"
+  },
+  "博多屋台 九州らーめん 翔太": {
+    "station": "自由が丘駅",
+    "address": "東京都目黒区自由が丘1-11-2",
+    "maps": "https://www.google.com/maps/search/?api=1&query=%E5%8D%9A%E5%A4%9A%E5%B1%8B%E5%8F%B0%20%E4%B9%9D%E5%B7%9E%E3%82%89%E3%83%BC%E3%82%81%E3%82%93%20%E7%BF%94%E5%A4%AA%20%E6%9D%B1%E4%BA%AC%E9%83%BD%E7%9B%AE%E9%BB%92%E5%8C%BA%E8%87%AA%E7%94%B1%E3%81%8C%E4%B8%981-11-2",
+    "source": "https://jiyugaoka.net/blog/entry-12982476170"
   }
 }
