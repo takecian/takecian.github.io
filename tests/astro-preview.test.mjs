@@ -169,10 +169,10 @@ test('the official Hatena icon and counter use the canonical article URL, only o
   }
 });
 
-test('the ramen notebook includes all 51 shops, 54 photos and station labels on the existing URL', () => {
+test('the ramen notebook includes all 52 shops, 55 photos and station labels on the existing URL', () => {
   const html = read('note/ramen/index.html');
   assert.match(html,/rel="canonical" href="https:\/\/takecian\.github\.io\/note\/ramen\//);
-  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 51);
+  assert.equal([...html.matchAll(/class="ramen-card"/g)].length, 52);
   assert.match(html, /<h2[^>]*>六本木周辺<\/h2>/);
   assert.match(html, /<h3[^>]*>一風堂 六本木店/);
   const roppongi = html.match(/<h2[^>]*>六本木周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
@@ -222,10 +222,19 @@ test('the ramen notebook includes all 51 shops, 54 photos and station labels on 
   assert.equal(areas.indexOf('自由が丘周辺'), areas.indexOf('目黒周辺') + 1);
   const jiyugaoka = html.match(/<h2[^>]*>自由が丘周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
   assert.ok(jiyugaoka);
-  assert.equal([...jiyugaoka.matchAll(/class="ramen-card"/g)].length, 1);
+  assert.equal([...jiyugaoka.matchAll(/class="ramen-card"/g)].length, 2);
   assert.match(jiyugaoka, /博多屋台 九州らーめん 翔太[\s\S]*#自由が丘駅/);
   assert.match(jiyugaoka, /\/images\/ramen\/thumbs\/shota-jiyugaoka\.jpg[^>]*loading="lazy"/);
   assert.match(jiyugaoka, /href="https:\/\/www\.google\.com\/maps\/search\//);
+  const misokuma = jiyugaoka.match(/<h3[^>]*>北海道らーめん みそ熊 自由が丘店([\s\S]*?)<\/li>/)?.[1];
+  assert.ok(misokuma);
+  assert.match(misokuma, /#自由が丘駅/);
+  assert.match(misokuma, /misokuma-jiyugaoka\.jpg[^>]*loading="lazy"/);
+  assert.match(misokuma, /href="https:\/\/www\.google\.com\/maps\/search\//);
+  for (const file of ['misokuma-jiyugaoka.jpeg', 'thumbs/misokuma-jiyugaoka.jpg']) {
+    const photo = fs.readFileSync('dist/images/ramen/' + file);
+    assert(!photo.includes(Buffer.from('Exif\0\0')));
+  }
   const shotaPhoto = fs.readFileSync('dist/images/ramen/shota-jiyugaoka.jpeg');
   assert(!shotaPhoto.includes(Buffer.from('Exif\0\0')));
   const musashi = html.match(/<h2[^>]*>武蔵小山・戸越周辺<\/h2>([\s\S]*?)<\/section>/)?.[1];
@@ -263,14 +272,14 @@ test('the ramen notebook includes all 51 shops, 54 photos and station labels on 
   assert.match(html,/一三五 醤油/);
   assert.match(html,/一三五 味噌/);
   const photos = [...html.matchAll(/src="(\/images\/ramen\/thumbs\/[^"]+)"/g)];
-  assert.equal(photos.length, 54);
+  assert.equal(photos.length, 55);
   for (const [, path] of photos) {
     const photo = fs.readFileSync('dist' + decodeURIComponent(path));
     assert(photo.length < 60000);
     assert(!photo.includes(Buffer.from('Exif\0\0')));
   }
   assert.equal([...html.matchAll(/<template[^>]*><iframe [^>]*src="https:\/\/www\.google\.com\/maps\/embed\?pb=/g)].length, 6);
-  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 46);
+  assert.equal([...html.matchAll(/Google マップで見る/g)].length - [...html.matchAll(/から地図を開けます/g)].length, 47);
   assert.equal([...html.matchAll(/食べログで見る/g)].length, 4);
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });

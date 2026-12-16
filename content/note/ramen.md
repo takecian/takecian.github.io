@@ -267,6 +267,14 @@ title: "ラーメン"
 
 ![チャーシュー、きくらげ、青ねぎがのったとんこつラーメン](/images/ramen/shota-jiyugaoka.jpeg)
 
+### 北海道らーめん みそ熊 自由が丘店
+
+[食べログ](https://tabelog.com/tokyo/A1317/A131703/13241986/)
+
+#### 味噌らーめん
+
+![味玉、チャーシュー、メンマ、わかめがのった味噌らーめん](/images/ramen/misokuma-jiyugaoka.jpeg)
+
 ## 武蔵小山・戸越周辺
 
 ### 麺恋処 爆龍
