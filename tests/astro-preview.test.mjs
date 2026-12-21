@@ -343,3 +343,24 @@ test('metadata supports explicit front matter and strips markup from generated d
   assert.equal(generated.description, 'Hello world & friends.');
   assert.equal(imageUrl('javascript:alert(1)', 'https://takecian.github.io'), 'https://takecian.github.io/images/og-default.png');
 });
+
+test('home explorer is before recent posts and not on the archives', async () => {
+  const { explorerIndex, filterExplorer } = await import('../src/lib/home-explorer.mjs');
+  const index = explorerIndex(entries);
+  const html = read('index.html');
+  assert.match(html, /<search\b[^>]+data-home-explorer/);
+  assert(html.indexOf('data-home-explorer') < html.indexOf('最近の記事'));
+  assert.match(html, /<label[^>]+for="home-search"/);
+  assert.match(html, /<template[^>]+data-index/);
+  for (const path of ['posts/index.html', 'page/1/index.html', 'page/2/index.html', 'note/ramen/index.html'])
+    assert.doesNotMatch(read(path), /data-home-explorer/);
+  assert(index.every(({ url }) => fs.existsSync('dist/'+routeFile(url))));
+  assert(!index.some(({ url }) => /privacy|support/.test(url)));
+  const ramen = ({ url }) => url === '/note/ramen/';
+  assert(filterExplorer(index, 'all', '  らーめん  ').some(ramen));
+  assert(!filterExplorer(index, 'posts', 'ラーメン').some(ramen));
+  assert(filterExplorer(index, 'work', 'ＷＯＲＫ').some(({ url }) => url === '/work/work/'));
+  assert(filterExplorer(index, 'work', 'DelayedCamera').some(({ url }) => url === '/dev/2016-05-15-delayedcamera/'));
+  assert.deepEqual(filterExplorer(index, 'all', 'xyzzy-unmatched'), []);
+  assert(!explorerIndex(allEntries).some(({ url }) => allEntries.some((entry) => entry.excluded && entry.url === url)));
+});
