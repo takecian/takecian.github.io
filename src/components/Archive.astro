@@ -1,7 +1,6 @@
 ---
 import Shell from '../layouts/Shell.astro';
 import EntryList from './EntryList.astro';
-import HomeExplorer from './HomeExplorer.astro';
 import { posts, pageCount, perPage } from '../lib/legacy-content.mjs';
 const { number = 1, inPosts = false } = Astro.props;
 const isHome = number === 1 && !inPosts;
@@ -10,7 +9,6 @@ const page = (n: number) => (n === 1 ? first : first+'page/'+n+'/');
 const items = posts.slice((number-1)*perPage,number*perPage);
 ---
 <Shell title={isHome ? 'takecian' : '記事一覧'+(number>1?' '+number:'')} kind="Diary" canonical={page(number)}>
-  {isHome && Astro.url.pathname === "/" && <HomeExplorer />}
   <section class="archive" aria-labelledby="entries">
     <h1 id="entries">{isHome ? '最近の記事' : '記事一覧'}</h1>
     <EntryList items={items} />

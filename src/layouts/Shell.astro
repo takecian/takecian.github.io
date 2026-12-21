@@ -1,4 +1,5 @@
 ---
+import SiteSearch from "../components/SiteSearch.astro";
 import SiteAnalytics from "../components/SiteAnalytics.astro";
 import { isRelease } from "../lib/pages-release.mjs";
 import { siteDescription, defaultImage, imageUrl } from "../lib/metadata.mjs";
@@ -53,6 +54,7 @@ const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/
     <a class="wordmark" href="/"><img src="/images/avatar.jpg" alt="" width="32" height="32"><span>takecian<span class="wordmark-detail"> / diary</span></span></a>
     <nav aria-label="メインメニュー">
       {nav.map(([href,label]) => <a href={href} aria-current={active(href) ? 'location' : undefined}>{label}</a>)}
+      <SiteSearch />
     </nav>
   </header>
   <main class="frame" id="main"><slot /></main>
@@ -73,7 +75,7 @@ const active = (href: string) => Astro.url.pathname.startsWith('/'+href.split('/
   img{max-width:100%;height:auto;vertical-align:middle}
   .frame{width:min(calc(100% - 2.5rem),52rem);margin-inline:auto}
   .site-header{display:flex;align-items:center;justify-content:space-between;min-height:5.4rem;gap:1rem;border-bottom:1px solid var(--line)}
-  .site-header nav{display:flex;gap:clamp(.65rem,2vw,1.5rem);flex-wrap:wrap}
+  .site-header nav{display:flex;align-items:center;gap:clamp(.65rem,2vw,1.5rem);flex-wrap:wrap}
   .site-header nav a{color:var(--sub);font-size:.95rem;text-decoration:none;padding-block:.4rem}
   .site-header nav a:hover,.site-header nav a[aria-current]{color:var(--green);text-decoration:underline}
   .wordmark{display:flex;align-items:center;gap:.65rem;font-weight:750;color:var(--text);text-decoration:none;white-space:nowrap}
