@@ -1,11 +1,6 @@
----
-import { explorerSections } from '../lib/home-explorer.mjs';
-const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
----
 <site-search>
-  <button type="button" class="trigger" aria-haspopup="dialog" hidden>
+  <button type="button" class="trigger" aria-label="ページ内検索" aria-haspopup="dialog" hidden>
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m16 16 4 4" /></svg>
-    ページ内検索
   </button>
   <dialog aria-labelledby="site-search-title">
     <header class="dialog-header">
@@ -15,9 +10,6 @@ const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
     <search aria-labelledby="site-search-title">
       <label for="site-search-input">タイトル・本文から探す</label>
       <input id="site-search-input" type="search" placeholder="例：iPhone、ラーメン" autocomplete="off" spellcheck="false" autofocus>
-      <div class="filters" role="group" aria-label="検索するカテゴリ">
-        {filters.map(([value, label]) => <button type="button" data-category={value} aria-pressed={value === 'all' ? 'true' : 'false'}>{label}</button>)}
-      </div>
       <p class="status" role="status" aria-atomic="true"></p>
       <ul class="results" aria-label="検索結果" hidden></ul>
       <button class="more" type="button" hidden>もっと表示</button>
@@ -35,15 +27,13 @@ const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
   const trigger = host?.querySelector<HTMLButtonElement>('.trigger');
   const dialog = host?.querySelector('dialog');
   const input = host?.querySelector('input');
-  const controls = host?.querySelectorAll<HTMLButtonElement>('[data-category]');
   const results = host?.querySelector<HTMLUListElement>('.results');
   const status = host?.querySelector<HTMLElement>('.status');
   const more = host?.querySelector<HTMLButtonElement>('.more');
   const retry = host?.querySelector<HTMLButtonElement>('.retry');
 
-  if (dialog && typeof dialog.showModal === 'function' && trigger && input && controls && results && status && more && retry) {
+  if (dialog && typeof dialog.showModal === 'function' && trigger && input && results && status && more && retry) {
     const pageSize = 5;
-    let category = 'all';
     let limit = pageSize;
     let index: Hit[] | undefined;
     let loading = false;
@@ -68,15 +58,15 @@ const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
     };
 
     const render = () => {
-      const isBrowsing = category !== 'all' || input.value.trim() !== '';
-      const matches = index && isBrowsing ? filterExplorer(index, category, input.value) : [];
+      const hasQuery = input.value.trim() !== '';
+      const matches = index && hasQuery ? filterExplorer(index, 'all', input.value) : [];
       results.replaceChildren(...matches.slice(0, limit).map(makeRow));
       results.hidden = !matches.length;
       more.hidden = matches.length <= limit;
       retry.hidden = !failed;
       status.textContent = failed ? '検索データを読み込めませんでした。'
         : loading ? '検索データを読み込み中…'
-        : !isBrowsing ? '' : !matches.length ? '見つかりませんでした。別のキーワードやカテゴリを試してください。'
+        : !hasQuery ? '' : !matches.length ? '見つかりませんでした。別のキーワードを試してください。'
         : matches.length <= limit ? matches.length + '件' : matches.length + '件中 ' + limit + '件を表示';
     };
 
@@ -119,14 +109,6 @@ const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
     });
     input.addEventListener('compositionend', updateQuery);
 
-    for (const button of controls) {
-      button.addEventListener('click', () => {
-        category = button.dataset.category ?? 'all';
-        for (const control of controls) control.setAttribute('aria-pressed', String(control === button));
-        updateQuery();
-      });
-    }
-
     more.addEventListener('click', () => {
       const firstNewRow = limit;
       limit += pageSize;
@@ -141,11 +123,10 @@ const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
   site-search{display:inline-flex}
   input,button{font:inherit;color:inherit}
   .trigger{
-    white-space:nowrap;display:inline-flex;gap:.35rem;align-items:center;
-    border:0;background:transparent;font-size:.9rem;color:var(--green);font-weight:700;
-    padding-inline:.2rem;
+    display:inline-grid;place-items:center;inline-size:44px;padding:0;
+    border:0;border-radius:.5rem;background:transparent;color:var(--green);
   }
-  .trigger:hover{text-decoration:underline;text-underline-offset:.2em}
+  .trigger:hover{background:var(--wash)}
   dialog{
     width:min(calc(100% - 1.5rem),40rem);max-height:calc(100% - 1.5rem);
     overflow:auto;overscroll-behavior:contain;
@@ -161,13 +142,11 @@ const filters = [['all', 'すべて'], ...Object.entries(explorerSections)];
     border:1px solid var(--sub);border-radius:.5rem;background:var(--paper);
   }
   input::placeholder{color:var(--sub);opacity:1}
-  .filters{display:flex;flex-wrap:wrap;gap:.35rem;margin-block-start:.65rem}
   button{min-height:44px;cursor:pointer}
   dialog button{
     padding:.25rem .8rem;border:1px solid var(--line);
     border-radius:1.4rem;background:transparent;font-size:.9rem;
   }
-  button[aria-pressed=true]{border-color:var(--green);background:var(--wash);color:var(--green);font-weight:750}
   input:focus-visible,button:focus-visible{outline:2px solid var(--green);outline-offset:2px}
   .status{margin:.7rem 0 .1rem;font-size:.88rem;color:var(--sub)}
   .status:empty{margin:0}
