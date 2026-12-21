@@ -343,3 +343,32 @@ test('metadata supports explicit front matter and strips markup from generated d
   assert.equal(generated.description, 'Hello world & friends.');
   assert.equal(imageUrl('javascript:alert(1)', 'https://takecian.github.io'), 'https://takecian.github.io/images/og-default.png');
 });
+
+test('shared header offers lazy-loaded title and body search of public entries', async () => {
+  const { filterExplorer, explorerSnippet } = await import('../src/lib/home-explorer.mjs');
+  const index = JSON.parse(read('search-index.json'));
+  for (const path of ['index.html', 'posts/index.html', 'note/ramen/index.html', 'work/work/index.html']) {
+    const html = read(path);
+    assert.match(html, /<header class="site-header[^>]*>[\s\S]+?<site-search/);
+    assert.match(html, /ページ内検索/);
+    assert.match(html, /<dialog[^>]+aria-labelledby="site-search-title"/);
+    assert.match(html, /<label[^>]+for="site-search-input"/);
+    assert.doesNotMatch(html, /data-index|data-home-explorer/);
+  }
+  assert(index.every(({ url }) => fs.existsSync('dist/'+routeFile(url))));
+  assert(!index.some(({ url }) => /privacy|support/.test(url)));
+  assert(!index.some(({ url }) => allEntries.some((entry) => entry.excluded && entry.url === url)));
+  const ramen = ({ url }) => url === '/note/ramen/';
+  assert(filterExplorer(index, 'all', '  らーめん  ').some(ramen));
+  assert(filterExplorer(index, 'note', 'みそ熊').some(ramen));
+  assert(!filterExplorer(index, 'posts', 'みそ熊').some(ramen));
+  assert.match(explorerSnippet(index.find(ramen).body, 'みそ熊'), /みそ熊/);
+  assert(filterExplorer(index, 'work', 'ＷＯＲＫ').some(({ url }) => url === '/work/work/'));
+  assert.deepEqual(filterExplorer(index, 'all', 'xyzzy-unmatched'), []);
+  const scores = [
+    { title: '本文だけ', section: 'note', body: 'ラーメン' },
+    { title: 'ラーメン', section: 'note', body: 'みそ熊' },
+  ];
+  assert.deepEqual(filterExplorer(scores, 'all', 'ラーメン'), [scores[1], scores[0]]);
+  assert.deepEqual(filterExplorer(scores, 'all', 'ラーメン みそ熊'), [scores[1]]);
+});
