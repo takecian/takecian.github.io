@@ -353,6 +353,9 @@ test('shared header offers lazy-loaded title and body search of public entries',
     assert.match(html, /ページ内検索/);
     assert.match(html, /<dialog[^>]+aria-labelledby="site-search-title"/);
     assert.match(html, /<label[^>]+for="site-search-input"/);
+    const [search] = html.match(/<site-search\b[^>]*>[\s\S]*?<\/site-search>/);
+    assert.match(search, /<button[^>]+aria-label="ページ内検索"[^>]*>\s*<svg\b[^>]*aria-hidden="true"[^>]*>[\s\S]*?<\/svg>\s*<\/button>/);
+    assert.doesNotMatch(search, /data-category|aria-pressed|検索するカテゴリ/);
     assert.doesNotMatch(html, /data-index|data-home-explorer/);
   }
   assert(index.every(({ url }) => fs.existsSync('dist/'+routeFile(url))));
@@ -360,7 +363,7 @@ test('shared header offers lazy-loaded title and body search of public entries',
   assert(!index.some(({ url }) => allEntries.some((entry) => entry.excluded && entry.url === url)));
   const ramen = ({ url }) => url === '/note/ramen/';
   assert(filterExplorer(index, 'all', '  らーめん  ').some(ramen));
-  assert(filterExplorer(index, 'note', 'みそ熊').some(ramen));
+  assert(filterExplorer(index, 'all', 'みそ熊').some(ramen));
   assert(!filterExplorer(index, 'posts', 'みそ熊').some(ramen));
   assert.match(explorerSnippet(index.find(ramen).body, 'みそ熊'), /みそ熊/);
   assert(filterExplorer(index, 'work', 'ＷＯＲＫ').some(({ url }) => url === '/work/work/'));
