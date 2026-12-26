@@ -284,7 +284,7 @@ test('the ramen notebook includes all 52 shops, 55 photos and station labels on 
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });
 
-test('GA4 is only offered in an enabled release and never loads before consent', () => {
+test('GA4 is only offered in an enabled release and starts unless opted out', () => {
   const id = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
   const expected = isRelease && /^G-[A-Z0-9]{8,20}$/.test(id);
   for (const path of [
@@ -299,6 +299,8 @@ test('GA4 is only offered in an enabled release and never loads before consent',
     if (expected) {
       assert.ok(html.includes(id), path);
       assert.match(html, /if \(isAllowed\(\)\) start\(\)/);
+      assert.match(html, /localStorage.getItem\(key\) !== 'denied'/);
+      assert.match(html, /localStorage.setItem\(key, 'denied'\)/);
       assert.match(html, /allow_google_signals: false/);
     }
   }

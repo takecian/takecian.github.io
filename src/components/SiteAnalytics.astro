@@ -3,9 +3,9 @@ const { measurementId } = Astro.props;
 ---
 <details id="site-analytics">
   <summary>アクセス解析の設定</summary>
-  <p>許可すると、閲覧したページのアクセス統計を Google Analytics に送信します。いつでもここで変更できます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google でのデータの使用</a></p>
-  <p id="site-analytics-status" role="status">アクセス解析はオフです。</p>
-  <button type="button" id="site-analytics-enable" disabled>許可する</button>
+  <p>閲覧したページのアクセス統計を Google Analytics に送信します。ここでいつでもオフにできます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja">Google でのデータの使用</a></p>
+  <p id="site-analytics-status" role="status">アクセス解析の設定を確認しています。</p>
+  <button type="button" id="site-analytics-enable" disabled>オンにする</button>
   <button type="button" id="site-analytics-disable" disabled>オフにする</button>
 </details>
 <script define:vars={{ measurementId }}>
@@ -14,8 +14,8 @@ const { measurementId } = Astro.props;
   const disable = document.getElementById('site-analytics-disable');
   const status = document.getElementById('site-analytics-status');
   function isAllowed() {
-    try { return localStorage.getItem(key) === 'granted'; }
-    catch { return false; }
+    try { return localStorage.getItem(key) !== 'denied'; }
+    catch { return true; }
   }
   function showState(allowed) {
     enable.disabled = allowed;
@@ -41,12 +41,13 @@ const { measurementId } = Astro.props;
   enable.addEventListener('click', () => {
     try { localStorage.setItem(key, 'granted'); }
     catch { status.textContent = '設定を保存できないため、アクセス解析はオフのままです。'; return; }
+    window['ga-disable-' + measurementId] = false;
     showState(true);
     start();
   });
   disable.addEventListener('click', () => {
     window['ga-disable-' + measurementId] = true;
-    try { localStorage.removeItem(key); }
+    try { localStorage.setItem(key, 'denied'); }
     catch { status.textContent = '設定を保存できませんでした。このページでは解析を停止しました。'; return; }
     showState(false);
     location.reload();
