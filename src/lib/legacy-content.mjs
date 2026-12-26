@@ -141,10 +141,11 @@ export function renderEntry(entry, issues = []) {
       return youtubeVideo(url) ? `${tag}${before}<a href="${xml(url)}">${xml(url)}</a>${after}` : raw;
     });
   return sanitizeHtml(html, {
-    allowedTags: [...sanitizeHtml.defaults.allowedTags,'img','figure','figcaption','hr','s','del','details','summary','time','picture','source','kbd','mark','sup','sub'],
+    allowedTags: [...sanitizeHtml.defaults.allowedTags,'img','video','figure','figcaption','hr','s','del','details','summary','time','picture','source','kbd','mark','sup','sub'],
     allowedAttributes: {
       '*': ['class','id','title'],
       a: ['href','name','target','rel','data-x-post-id','data-youtube-id','data-youtube-start'], img: ['src','srcset','alt','width','height','loading','decoding'],
+      video: ['src','controls','playsinline','preload','width','height','poster'],
       source: ['srcset','media','type'], time: ['datetime'], ol: ['start'],
       td: ['colspan','rowspan'], th: ['colspan','rowspan','scope'],
     },
