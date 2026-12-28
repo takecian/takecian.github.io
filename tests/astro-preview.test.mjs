@@ -284,6 +284,73 @@ test('the ramen notebook includes all 52 shops, 55 photos and station labels on 
   assert.doesNotMatch(read('note/index.html'), /class="ramen-card"/);
 });
 
+// Check JPEG metadata, not the compressed photo or ICC-profile creation dates.
+function captureTimestampTags(photo) {
+  assert.equal(photo.readUInt16BE(0), 0xffd8);
+  const tags = [];
+  for (let offset = 2; offset + 3 < photo.length;) {
+    assert.equal(photo[offset++], 0xff);
+    while (photo[offset] === 0xff) offset++;
+    const marker = photo[offset++];
+    if (marker === 0xda || marker === 0xd9) break;
+    const length = photo.readUInt16BE(offset);
+    assert(length >= 2 && offset + length <= photo.length);
+    const segment = photo.subarray(offset + 2, offset + length);
+    offset += length;
+    if (marker !== 0xe1) continue;
+    if (segment.subarray(0, 6).equals(Buffer.from('Exif\0\0'))) {
+      const tiff = segment.subarray(6);
+      const little = tiff.subarray(0, 2).toString() === 'II';
+      assert(little || tiff.subarray(0, 2).toString() === 'MM');
+      const u16 = (i) => little ? tiff.readUInt16LE(i) : tiff.readUInt16BE(i);
+      const u32 = (i) => little ? tiff.readUInt32LE(i) : tiff.readUInt32BE(i);
+      assert.equal(u16(2), 42);
+      const visited = new Set();
+      const timestamp = new Set([0x0132, 0x9003, 0x9004, 0x9010, 0x9011, 0x9012, 0x9290, 0x9291, 0x9292]);
+      function scanIfd(start, group) {
+        if (!start || visited.has(start)) return;
+        visited.add(start);
+        const count = u16(start);
+        for (let i = 0; i < count; i++) {
+          const entry = start + 2 + i * 12;
+          const tag = u16(entry);
+          if (group === 'GPS' ? tag === 0x0007 || tag === 0x001d : timestamp.has(tag)) {
+            tags.push(group + ':' + tag.toString(16));
+          }
+          if (tag === 0x8769 || tag === 0x8825) {
+            scanIfd(u32(entry + 8), tag === 0x8825 ? 'GPS' : 'EXIF');
+          }
+        }
+        scanIfd(u32(start + 2 + count * 12), group);
+      }
+      scanIfd(u32(4), 'IFD');
+    } else if (segment.subarray(0, 29).toString() === 'http://ns.adobe.com/xap/1.0/\0') {
+      if (/\b(?:DateTimeOriginal|DateTimeDigitized|CreateDate|ModifyDate|DateCreated|GPSTimeStamp|GPSDateStamp|GPSDateTime|MetadataDate)\b/.test(segment.toString('utf8'))) {
+        tags.push('XMP timestamp');
+      }
+    }
+  }
+  return tags;
+}
+
+test('ramen JPEGs in the current tree and deployed assets omit capture timestamps', () => {
+  // Positive control: the immutable old baseline still has timestamps.
+  const legacy = execFileSync('git', ['show', publishedBaseline + ':images/ramen/IMG_5581.jpeg'], { maxBuffer: 20 * 1024 * 1024 });
+  assert(captureTimestampTags(legacy).length > 0);
+  for (const directory of ['images/ramen', 'static/images/ramen', 'dist/images/ramen']) {
+    const files = fs.readdirSync(directory, { recursive: true }).filter((file) => /\.(jpe?g)$/i.test(file));
+    assert(files.length > 0, directory);
+    for (const file of files) {
+      assert.deepEqual(captureTimestampTags(fs.readFileSync(directory + '/' + file)), [], directory + '/' + file);
+    }
+  }
+  // The old paths must still resolve through the sanitized static copy,
+  // never by falling back to the original public baseline.
+  for (const file of ['IMG_5581.jpeg', '九州じゃんがら芝大門.jpeg', '油そば_東京麺珍亭本舗.jpeg']) {
+    assert(fs.readFileSync('static/images/ramen/' + file).equals(fs.readFileSync('dist/images/ramen/' + file)));
+  }
+});
+
 test('GA4 is only offered in an enabled release and starts unless opted out', () => {
   const id = process.env.PAGES_GA4_MEASUREMENT_ID ?? '';
   const expected = isRelease && /^G-[A-Z0-9]{8,20}$/.test(id);
